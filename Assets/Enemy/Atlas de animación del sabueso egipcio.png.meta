@@ -1,0 +1,494 @@
+fileFormatVersion: 2
+guid: e1ff529ea2f602646acd5f585d538a8d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2207947862261598534
+    second: "Atlas de animaci\xF3n del sabueso egipcio_0"
+  - first:
+      213: -3847492560914703421
+    second: "Atlas de animaci\xF3n del sabueso egipcio_1"
+  - first:
+      213: -5337070095716421189
+    second: "Atlas de animaci\xF3n del sabueso egipcio_2"
+  - first:
+      213: -1333911083387226674
+    second: "Atlas de animaci\xF3n del sabueso egipcio_3"
+  - first:
+      213: 6745348483424222371
+    second: "Atlas de animaci\xF3n del sabueso egipcio_4"
+  - first:
+      213: 3306665524462309504
+    second: "Atlas de animaci\xF3n del sabueso egipcio_5"
+  - first:
+      213: 7221527187066310702
+    second: "Atlas de animaci\xF3n del sabueso egipcio_6"
+  - first:
+      213: -9084626687070830204
+    second: "Atlas de animaci\xF3n del sabueso egipcio_7"
+  - first:
+      213: -4733675951057765251
+    second: "Atlas de animaci\xF3n del sabueso egipcio_8"
+  - first:
+      213: 8292056209031390856
+    second: "Atlas de animaci\xF3n del sabueso egipcio_9"
+  - first:
+      213: 5538140729235301364
+    second: "Atlas de animaci\xF3n del sabueso egipcio_10"
+  - first:
+      213: -8742528785389861707
+    second: "Atlas de animaci\xF3n del sabueso egipcio_11"
+  - first:
+      213: -6719327039405997292
+    second: "Atlas de animaci\xF3n del sabueso egipcio_12"
+  - first:
+      213: -5035045776570963748
+    second: "Atlas de animaci\xF3n del sabueso egipcio_13"
+  - first:
+      213: 8754498169293440888
+    second: "Atlas de animaci\xF3n del sabueso egipcio_14"
+  - first:
+      213: 6713838986646875233
+    second: "Atlas de animaci\xF3n del sabueso egipcio_15"
+  - first:
+      213: 5260610593508308602
+    second: "Atlas de animaci\xF3n del sabueso egipcio_16"
+  - first:
+      213: 3851264384811630310
+    second: "Atlas de animaci\xF3n del sabueso egipcio_17"
+  - first:
+      213: 4549907926569777607
+    second: "Atlas de animaci\xF3n del sabueso egipcio_18"
+  - first:
+      213: -5079297304186965487
+    second: "Atlas de animaci\xF3n del sabueso egipcio_19"
+  - first:
+      213: -868215502362147977
+    second: "Atlas de animaci\xF3n del sabueso egipcio_20"
+  - first:
+      213: 5857279796372488731
+    second: "Atlas de animaci\xF3n del sabueso egipcio_21"
+  - first:
+      213: -8148367728438834835
+    second: "Atlas de animaci\xF3n del sabueso egipcio_22"
+  - first:
+      213: 5425675440724031425
+    second: "Atlas de animaci\xF3n del sabueso egipcio_23"
+  - first:
+      213: -3799951220267729740
+    second: "Atlas de animaci\xF3n del sabueso egipcio_24"
+  - first:
+      213: 5170111837623918214
+    second: "Atlas de animaci\xF3n del sabueso egipcio_25"
+  - first:
+      213: -107111255115421160
+    second: "Atlas de animaci\xF3n del sabueso egipcio_26"
+  - first:
+      213: 8970168517308105429
+    second: "Atlas de animaci\xF3n del sabueso egipcio_27"
+  - first:
+      213: 3452310745969640290
+    second: "Atlas de animaci\xF3n del sabueso egipcio_28"
+  - first:
+      213: 3548491370028275076
+    second: "Atlas de animaci\xF3n del sabueso egipcio_29"
+  - first:
+      213: 7419783146955491156
+    second: "Atlas de animaci\xF3n del sabueso egipcio_30"
+  - first:
+      213: -5770552519271008167
+    second: "Atlas de animaci\xF3n del sabueso egipcio_31"
+  - first:
+      213: -5257223288270039222
+    second: "Atlas de animaci\xF3n del sabueso egipcio_32"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Atlas de animaci\xF3n del sabueso egipcio_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 724
+        width: 362
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab670531e1bcb51e0800000000000000
+      internalID: -2207947862261598534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Atlas de animaci\xF3n del sabueso egipcio_1"
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 724
+        width: 362
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cb98b696e5fa9ac0800000000000000
+      internalID: -3847492560914703421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Atlas de animaci\xF3n del sabueso egipcio_2"
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 724
+        width: 362
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb17673660beee5b0800000000000000
+      internalID: -5337070095716421189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Atlas de animaci\xF3n del sabueso egipcio_3"
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 724
+        width: 362
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec57fb0efeefc7de0800000000000000
+      internalID: -1333911083387226674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Atlas de animaci\xF3n del sabueso egipcio_4"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 380
+        width: 362
+        height: 350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ac78b015ba4c9d50800000000000000
+      internalID: 6745348483424222371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Atlas de animaci\xF3n del sabueso egipcio_5"
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 380
+        width: 362
+        height: 350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0805b9866c2a3ed20800000000000000
+      internalID: 3306665524462309504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Atlas de animaci\xF3n del sabueso egipcio_6"
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 380
+        width: 362
+        height: 350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e20d9e027b4083460800000000000000
+      internalID: 7221527187066310702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Atlas de animaci\xF3n del sabueso egipcio_7"
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 380
+        width: 362
+        height: 350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4810c18192cece180800000000000000
+      internalID: -9084626687070830204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Atlas de animaci\xF3n del sabueso egipcio_8"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 25
+        width: 362
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7c74677dca9e4eb0800000000000000
+      internalID: -4733675951057765251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Atlas de animaci\xF3n del sabueso egipcio_9"
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 25
+        width: 362
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88663ec503d431370800000000000000
+      internalID: 8292056209031390856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Atlas de animaci\xF3n del sabueso egipcio_10"
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 25
+        width: 362
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f36132a6ad6bdc40800000000000000
+      internalID: 5538140729235301364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Atlas de animaci\xF3n del sabueso egipcio_11"
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 25
+        width: 362
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b4c53cb36c4ca680800000000000000
+      internalID: -8742528785389861707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ab6630be8563b294bb60486e51ae135d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":3.0},"gridSpriteSize":{"x":362.0,"y":362.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      "Atlas de animaci\xF3n del sabueso egipcio_0": -2207947862261598534
+      "Atlas de animaci\xF3n del sabueso egipcio_1": -3847492560914703421
+      "Atlas de animaci\xF3n del sabueso egipcio_10": 5538140729235301364
+      "Atlas de animaci\xF3n del sabueso egipcio_11": -8742528785389861707
+      "Atlas de animaci\xF3n del sabueso egipcio_2": -5337070095716421189
+      "Atlas de animaci\xF3n del sabueso egipcio_3": -1333911083387226674
+      "Atlas de animaci\xF3n del sabueso egipcio_4": 6745348483424222371
+      "Atlas de animaci\xF3n del sabueso egipcio_5": 3306665524462309504
+      "Atlas de animaci\xF3n del sabueso egipcio_6": 7221527187066310702
+      "Atlas de animaci\xF3n del sabueso egipcio_7": -9084626687070830204
+      "Atlas de animaci\xF3n del sabueso egipcio_8": -4733675951057765251
+      "Atlas de animaci\xF3n del sabueso egipcio_9": 8292056209031390856
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

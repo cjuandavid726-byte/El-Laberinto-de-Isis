@@ -1,0 +1,676 @@
+fileFormatVersion: 2
+guid: 9ce3d010384df034cb024bf7203e1c6f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5511886003494791560
+    second: Trampas del laberinto de Isis-3_0
+  - first:
+      213: -7200338474111835783
+    second: Trampas del laberinto de Isis-3_1
+  - first:
+      213: -2439262359382513645
+    second: Trampas del laberinto de Isis-3_2
+  - first:
+      213: 4793004328620611358
+    second: Trampas del laberinto de Isis-3_3
+  - first:
+      213: -1194935368018993121
+    second: Trampas del laberinto de Isis-3_4
+  - first:
+      213: 3950903137623840402
+    second: Trampas del laberinto de Isis-3_5
+  - first:
+      213: -9217443334529784017
+    second: Trampas del laberinto de Isis-3_6
+  - first:
+      213: -8555357507978801801
+    second: Trampas del laberinto de Isis-3_7
+  - first:
+      213: -8843365253324127070
+    second: Trampas del laberinto de Isis-3_8
+  - first:
+      213: -1451842683152533406
+    second: Trampas del laberinto de Isis-3_9
+  - first:
+      213: -4388516395874433304
+    second: Trampas del laberinto de Isis-3_10
+  - first:
+      213: -1861045023202230662
+    second: Trampas del laberinto de Isis-3_11
+  - first:
+      213: 3078594243074053637
+    second: Trampas del laberinto de Isis-3_12
+  - first:
+      213: 6758812090440042383
+    second: Trampas del laberinto de Isis-3_13
+  - first:
+      213: 3634116111717057925
+    second: Trampas del laberinto de Isis-3_14
+  - first:
+      213: 8993491906022292725
+    second: Trampas del laberinto de Isis-3_15
+  - first:
+      213: -307065436223283788
+    second: Trampas del laberinto de Isis-3_16
+  - first:
+      213: -1572343841713082890
+    second: Trampas del laberinto de Isis-3_17
+  - first:
+      213: -7184108372478638451
+    second: Trampas del laberinto de Isis-3_18
+  - first:
+      213: -2959730482278523072
+    second: Trampas del laberinto de Isis-3_19
+  - first:
+      213: 8473135347075760985
+    second: Trampas del laberinto de Isis-3_20
+  - first:
+      213: 7027422035320895349
+    second: Trampas del laberinto de Isis-3_21
+  - first:
+      213: 1268130922334598905
+    second: Trampas del laberinto de Isis-3_22
+  - first:
+      213: -7382817771559536289
+    second: Trampas del laberinto de Isis-3_23
+  - first:
+      213: 4088175487936032923
+    second: Trampas del laberinto de Isis-3_24
+  - first:
+      213: -3554480484518593027
+    second: Trampas del laberinto de Isis-3_25
+  - first:
+      213: 163537123765933177
+    second: Trampas del laberinto de Isis-3_26
+  - first:
+      213: -4495067153633888906
+    second: Trampas del laberinto de Isis-3_27
+  - first:
+      213: 866494373252542129
+    second: Trampas del laberinto de Isis-3_28
+  - first:
+      213: 1483316137960863654
+    second: Trampas del laberinto de Isis-3_29
+  - first:
+      213: 6706132758454519688
+    second: Trampas del laberinto de Isis-3_30
+  - first:
+      213: -1891350285530612750
+    second: Trampas del laberinto de Isis-3_31
+  - first:
+      213: -1540124884954018218
+    second: Trampas del laberinto de Isis-3_32
+  - first:
+      213: -5571219306044226909
+    second: Trampas del laberinto de Isis-3_33
+  - first:
+      213: 3066803900941463333
+    second: Trampas del laberinto de Isis-3_34
+  - first:
+      213: 7791842785345575386
+    second: Trampas del laberinto de Isis-3_35
+  - first:
+      213: -4242392961115823908
+    second: Trampas del laberinto de Isis-3_36
+  - first:
+      213: 6533751404721161421
+    second: Trampas del laberinto de Isis-3_37
+  - first:
+      213: 2988662406856635135
+    second: Trampas del laberinto de Isis-3_38
+  - first:
+      213: 7703045581705414100
+    second: Trampas del laberinto de Isis-3_39
+  - first:
+      213: 6989466894042967648
+    second: Trampas del laberinto de Isis-3_40
+  - first:
+      213: 5910242013913812315
+    second: Trampas del laberinto de Isis-3_41
+  - first:
+      213: -3777436417076345834
+    second: Trampas del laberinto de Isis-3_42
+  - first:
+      213: -3040417907432201957
+    second: Trampas del laberinto de Isis-3_43
+  - first:
+      213: 3254841722069730528
+    second: Trampas del laberinto de Isis-3_44
+  - first:
+      213: 3070841090337981410
+    second: Trampas del laberinto de Isis-3_45
+  - first:
+      213: -5004435401749832294
+    second: Trampas del laberinto de Isis-3_46
+  - first:
+      213: 648551183604520675
+    second: Trampas del laberinto de Isis-3_47
+  - first:
+      213: -8683122569730163765
+    second: Trampas del laberinto de Isis-3_48
+  - first:
+      213: 8541858109305904472
+    second: Trampas del laberinto de Isis-3_49
+  - first:
+      213: 6728925283262449080
+    second: Trampas del laberinto de Isis-3_50
+  - first:
+      213: -920982148363139959
+    second: Trampas del laberinto de Isis-3_51
+  - first:
+      213: -7532847524223674686
+    second: Trampas del laberinto de Isis-3_52
+  - first:
+      213: -3105759630772661691
+    second: Trampas del laberinto de Isis-3_53
+  - first:
+      213: 104258194945275160
+    second: Trampas del laberinto de Isis-3_54
+  - first:
+      213: 7206855954458556524
+    second: Trampas del laberinto de Isis-3_55
+  - first:
+      213: 4690175548739438717
+    second: Trampas del laberinto de Isis-3_56
+  - first:
+      213: -1957140366054530010
+    second: Trampas del laberinto de Isis-3_57
+  - first:
+      213: -7559660509518174195
+    second: Trampas del laberinto de Isis-3_58
+  - first:
+      213: -4867279007467377198
+    second: Trampas del laberinto de Isis-3_59
+  - first:
+      213: -2874438696394445091
+    second: Trampas del laberinto de Isis-3_60
+  - first:
+      213: 1781636103364681547
+    second: Trampas del laberinto de Isis-3_61
+  - first:
+      213: -6747183951932184338
+    second: Trampas del laberinto de Isis-3_62
+  - first:
+      213: 6385954197774656413
+    second: Trampas del laberinto de Isis-3_63
+  - first:
+      213: 5471911243105634817
+    second: Trampas del laberinto de Isis-3_64
+  - first:
+      213: -6494255770406270861
+    second: Trampas del laberinto de Isis-3_65
+  - first:
+      213: 5635814221717276420
+    second: Trampas del laberinto de Isis-3_66
+  - first:
+      213: -6441084467787257034
+    second: Trampas del laberinto de Isis-3_67
+  - first:
+      213: -2195491638043122275
+    second: Trampas del laberinto de Isis-3_68
+  - first:
+      213: 6336379402918489544
+    second: Trampas del laberinto de Isis-3_69
+  - first:
+      213: 7368283498983547235
+    second: Trampas del laberinto de Isis-3_70
+  - first:
+      213: 766580563641365635
+    second: Trampas del laberinto de Isis-3_71
+  - first:
+      213: -2274792319550193055
+    second: Trampas del laberinto de Isis-3_72
+  - first:
+      213: -9086542537696615866
+    second: Trampas del laberinto de Isis-3_73
+  - first:
+      213: -8870470411070819032
+    second: Trampas del laberinto de Isis-3_74
+  - first:
+      213: -1455266907304552856
+    second: Trampas del laberinto de Isis-3_75
+  - first:
+      213: 7141802061057152763
+    second: Trampas del laberinto de Isis-3_76
+  - first:
+      213: -6244366232373050659
+    second: Trampas del laberinto de Isis-3_77
+  - first:
+      213: 7767276174127347313
+    second: Trampas del laberinto de Isis-3_78
+  - first:
+      213: 6790902970186550626
+    second: Trampas del laberinto de Isis-3_79
+  - first:
+      213: 1269758413856186803
+    second: Trampas del laberinto de Isis-3_80
+  - first:
+      213: 3767199152396435749
+    second: Trampas del laberinto de Isis-3_81
+  - first:
+      213: 5631905599799834392
+    second: Trampas del laberinto de Isis-3_82
+  - first:
+      213: -6050849399183001734
+    second: Trampas del laberinto de Isis-3_83
+  - first:
+      213: 8680197240179716663
+    second: Trampas del laberinto de Isis-3_84
+  - first:
+      213: -1831664792106398421
+    second: Trampas del laberinto de Isis-3_85
+  - first:
+      213: 6472399348978189058
+    second: Trampas del laberinto de Isis-3_86
+  - first:
+      213: 6023063003603615068
+    second: Trampas del laberinto de Isis-3_87
+  - first:
+      213: -5038721244942987912
+    second: Trampas del laberinto de Isis-3_88
+  - first:
+      213: 5743419823317888705
+    second: Trampas del laberinto de Isis-3_89
+  - first:
+      213: -7183544693222057347
+    second: Trampas del laberinto de Isis-3_90
+  - first:
+      213: 168160054952709829
+    second: Trampas del laberinto de Isis-3_91
+  - first:
+      213: -5170186586584222356
+    second: Trampas del laberinto de Isis-3_92
+  - first:
+      213: -7468667175357144440
+    second: Trampas del laberinto de Isis-3_93
+  - first:
+      213: 1683159818811706179
+    second: Trampas del laberinto de Isis-3_94
+  - first:
+      213: -1144298081771828996
+    second: Trampas del laberinto de Isis-3_95
+  - first:
+      213: 2450601349602075606
+    second: Trampas del laberinto de Isis-3_96
+  - first:
+      213: -1174950852757683237
+    second: Trampas del laberinto de Isis-3_97
+  - first:
+      213: -1397501604963792145
+    second: Trampas del laberinto de Isis-3_98
+  - first:
+      213: 1802709791495053472
+    second: Trampas del laberinto de Isis-3_99
+  - first:
+      213: 7286850009755232889
+    second: Trampas del laberinto de Isis-3_100
+  - first:
+      213: 9093158327815673557
+    second: Trampas del laberinto de Isis-3_101
+  - first:
+      213: -1134899547081745238
+    second: Trampas del laberinto de Isis-3_102
+  - first:
+      213: 3167944621496296048
+    second: Trampas del laberinto de Isis-3_103
+  - first:
+      213: 5655885736166020290
+    second: Trampas del laberinto de Isis-3_104
+  - first:
+      213: 4391123471270461171
+    second: Trampas del laberinto de Isis-3_105
+  - first:
+      213: 6345185062280784124
+    second: Trampas del laberinto de Isis-3_106
+  - first:
+      213: 5553613438862545728
+    second: Trampas del laberinto de Isis-3_107
+  - first:
+      213: 666376122859191365
+    second: Trampas del laberinto de Isis-3_108
+  - first:
+      213: -8054538147210741705
+    second: Trampas del laberinto de Isis-3_109
+  - first:
+      213: 2067605105914419673
+    second: Trampas del laberinto de Isis-3_110
+  - first:
+      213: -1664144015786503951
+    second: Trampas del laberinto de Isis-3_111
+  - first:
+      213: -7578076572434002781
+    second: Trampas del laberinto de Isis-3_112
+  - first:
+      213: 2155643108499153011
+    second: Trampas del laberinto de Isis-3_113
+  - first:
+      213: 1921612173150489566
+    second: Trampas del laberinto de Isis-3_114
+  - first:
+      213: -8079159476266271229
+    second: Trampas del laberinto de Isis-3_115
+  - first:
+      213: 7985900604300913066
+    second: Trampas del laberinto de Isis-3_116
+  - first:
+      213: -4794235230580282940
+    second: Trampas del laberinto de Isis-3_117
+  - first:
+      213: -8600887708788777455
+    second: Trampas del laberinto de Isis-3_118
+  - first:
+      213: 971487943331036659
+    second: Trampas del laberinto de Isis-3_119
+  - first:
+      213: 7069657138184590733
+    second: Trampas del laberinto de Isis-3_120
+  - first:
+      213: -2726085684084064826
+    second: Trampas del laberinto de Isis-3_121
+  - first:
+      213: 5097418291770974745
+    second: Trampas del laberinto de Isis-3_122
+  - first:
+      213: 2390596282852664678
+    second: Trampas del laberinto de Isis-3_123
+  - first:
+      213: 2659295910934150300
+    second: Trampas del laberinto de Isis-3_124
+  - first:
+      213: -8697039374569007405
+    second: Trampas del laberinto de Isis-3_125
+  - first:
+      213: 2151843177511538123
+    second: Trampas del laberinto de Isis-3_126
+  - first:
+      213: -1642348035723177012
+    second: Trampas del laberinto de Isis-3_127
+  - first:
+      213: 2905202273318151786
+    second: Trampas del laberinto de Isis-3_128
+  - first:
+      213: 8340611430251926588
+    second: Trampas del laberinto de Isis-3_129
+  - first:
+      213: 1430810951462112922
+    second: Trampas del laberinto de Isis-3_130
+  - first:
+      213: 3245349923440253688
+    second: Trampas del laberinto de Isis-3_131
+  - first:
+      213: 8534358471291198459
+    second: Trampas del laberinto de Isis-3_132
+  - first:
+      213: 3404587921259494323
+    second: Trampas del laberinto de Isis-3_133
+  - first:
+      213: 659235399627289565
+    second: Trampas del laberinto de Isis-3_134
+  - first:
+      213: -2839533951570405955
+    second: Trampas del laberinto de Isis-3_135
+  - first:
+      213: -2625550570769031078
+    second: Trampas del laberinto de Isis-3_136
+  - first:
+      213: 1638674411694785154
+    second: Trampas del laberinto de Isis-3_137
+  - first:
+      213: 1052709512378631354
+    second: Trampas del laberinto de Isis-3_138
+  - first:
+      213: 3603150875682157531
+    second: Trampas del laberinto de Isis-3_139
+  - first:
+      213: 1836696765454783088
+    second: Trampas del laberinto de Isis-3_140
+  - first:
+      213: 6642589031595312126
+    second: Trampas del laberinto de Isis-3_141
+  - first:
+      213: -3028385483879990523
+    second: Trampas del laberinto de Isis-3_142
+  - first:
+      213: -6505019553620118434
+    second: Trampas del laberinto de Isis-3_143
+  - first:
+      213: -4766688921269494258
+    second: Trampas del laberinto de Isis-3_144
+  - first:
+      213: 6594310476625996378
+    second: Trampas del laberinto de Isis-3_145
+  - first:
+      213: -7241962074373011621
+    second: Trampas del laberinto de Isis-3_146
+  - first:
+      213: -1938623661118420741
+    second: Trampas del laberinto de Isis-3_147
+  - first:
+      213: -1128926100251111347
+    second: Trampas del laberinto de Isis-3_148
+  - first:
+      213: -4952386989157050923
+    second: Trampas del laberinto de Isis-3_149
+  - first:
+      213: -8981697258108446925
+    second: Trampas del laberinto de Isis-3_150
+  - first:
+      213: 5652355800129097015
+    second: Trampas del laberinto de Isis-3_151
+  - first:
+      213: -521847639709677317
+    second: Trampas del laberinto de Isis-3_152
+  - first:
+      213: -4723418880766151751
+    second: Trampas del laberinto de Isis-3_153
+  - first:
+      213: 8321321094269776916
+    second: Trampas del laberinto de Isis-3_154
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Trampas del laberinto de Isis-3_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 624
+        width: 625
+        height: 623
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88921c0fd172e7c40800000000000000
+      internalID: 5511886003494791560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trampas del laberinto de Isis-3_1
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 624
+        width: 625
+        height: 623
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9716cfb8e42431c90800000000000000
+      internalID: -7200338474111835783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trampas del laberinto de Isis-3_2
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1
+        width: 625
+        height: 623
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3182603decff52ed0800000000000000
+      internalID: -2439262359382513645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trampas del laberinto de Isis-3_3
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 1
+        width: 625
+        height: 623
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e17575eda0c248240800000000000000
+      internalID: 4793004328620611358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 58eba4bd5d36edf4184a0fdbc59269a6
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":2.0,"y":2.0},"gridSpriteSize":{"x":625.0,"y":623.0},"gridSpriteOffset":{"x":4.0,"y":7.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Trampas del laberinto de Isis-3_0: 5511886003494791560
+      Trampas del laberinto de Isis-3_1: -7200338474111835783
+      Trampas del laberinto de Isis-3_2: -2439262359382513645
+      Trampas del laberinto de Isis-3_3: 4793004328620611358
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

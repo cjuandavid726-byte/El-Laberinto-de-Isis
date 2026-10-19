@@ -1,0 +1,461 @@
+fileFormatVersion: 2
+guid: 73e0adeb7667a3b46bf1c6278e31e2fc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8797524195732890992
+    second: Sabueso egipcio_ secuencia de mordida-1_0
+  - first:
+      213: 1175699480656803647
+    second: Sabueso egipcio_ secuencia de mordida-1_1
+  - first:
+      213: -8006259794117552764
+    second: Sabueso egipcio_ secuencia de mordida-1_2
+  - first:
+      213: 2021740642817812754
+    second: Sabueso egipcio_ secuencia de mordida-1_3
+  - first:
+      213: -5322742614479103736
+    second: Sabueso egipcio_ secuencia de mordida-1_4
+  - first:
+      213: 6686602849217427334
+    second: Sabueso egipcio_ secuencia de mordida-1_5
+  - first:
+      213: 6887584776960871332
+    second: Sabueso egipcio_ secuencia de mordida-1_6
+  - first:
+      213: -8501016592311548768
+    second: Sabueso egipcio_ secuencia de mordida-1_7
+  - first:
+      213: -3240065709464227945
+    second: Sabueso egipcio_ secuencia de mordida-1_8
+  - first:
+      213: 6566751593506582655
+    second: Sabueso egipcio_ secuencia de mordida-1_9
+  - first:
+      213: -2705863173337785541
+    second: Sabueso egipcio_ secuencia de mordida-1_10
+  - first:
+      213: 8543624365213668801
+    second: Sabueso egipcio_ secuencia de mordida-1_11
+  - first:
+      213: 7713946313809145154
+    second: Sabueso egipcio_ secuencia de mordida-1_12
+  - first:
+      213: -6955007069790514700
+    second: Sabueso egipcio_ secuencia de mordida-1_13
+  - first:
+      213: 5441900163788022598
+    second: Sabueso egipcio_ secuencia de mordida-1_14
+  - first:
+      213: -7629854825725609781
+    second: Sabueso egipcio_ secuencia de mordida-1_15
+  - first:
+      213: -6644822302188200996
+    second: Sabueso egipcio_ secuencia de mordida-1_16
+  - first:
+      213: 2729638406454601142
+    second: Sabueso egipcio_ secuencia de mordida-1_17
+  - first:
+      213: 8514435573000362092
+    second: Sabueso egipcio_ secuencia de mordida-1_18
+  - first:
+      213: -7300407701103055212
+    second: Sabueso egipcio_ secuencia de mordida-1_19
+  - first:
+      213: -1154130030402462308
+    second: Sabueso egipcio_ secuencia de mordida-1_20
+  - first:
+      213: -6394649992712790548
+    second: Sabueso egipcio_ secuencia de mordida-1_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sabueso egipcio_ secuencia de mordida-1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 710
+        width: 361
+        height: 377
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 075209d05a5171a70800000000000000
+      internalID: 8797524195732890992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabueso egipcio_ secuencia de mordida-1_1
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 710
+        width: 375
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f37f823d27ce05010800000000000000
+      internalID: 1175699480656803647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabueso egipcio_ secuencia de mordida-1_2
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 710
+        width: 361
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 15, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4859120e22d04e090800000000000000
+      internalID: -8006259794117552764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabueso egipcio_ secuencia de mordida-1_3
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 710
+        width: 361
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 219202b276aae0c10800000000000000
+      internalID: 2021740642817812754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabueso egipcio_ secuencia de mordida-1_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 363
+        width: 413
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80993211bc1d126b0800000000000000
+      internalID: -5322742614479103736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabueso egipcio_ secuencia de mordida-1_5
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 363
+        width: 394
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68738bd3dd59bcc50800000000000000
+      internalID: 6686602849217427334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabueso egipcio_ secuencia de mordida-1_6
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 363
+        width: 361
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 39, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ab0427dcdd959f50800000000000000
+      internalID: 6887584776960871332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabueso egipcio_ secuencia de mordida-1_7
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 363
+        width: 361
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a481991372560a80800000000000000
+      internalID: -8501016592311548768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabueso egipcio_ secuencia de mordida-1_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1
+        width: 361
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79fe5726769f803d0800000000000000
+      internalID: -3240065709464227945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabueso egipcio_ secuencia de mordida-1_9
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 1
+        width: 361
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f70b03b38c9c12b50800000000000000
+      internalID: 6566751593506582655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabueso egipcio_ secuencia de mordida-1_10
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 1
+        width: 361
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3bd366b7c7d27ad0800000000000000
+      internalID: -2705863173337785541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabueso egipcio_ secuencia de mordida-1_11
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 1
+        width: 361
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c5dee6181d019670800000000000000
+      internalID: 8543624365213668801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7f25b0c0a0b0542428eb3f96a465bcf4
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":3.0},"gridSpriteSize":{"x":361.0,"y":362.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Sabueso egipcio_ secuencia de mordida-1_0: 8797524195732890992
+      Sabueso egipcio_ secuencia de mordida-1_1: 1175699480656803647
+      Sabueso egipcio_ secuencia de mordida-1_10: -2705863173337785541
+      Sabueso egipcio_ secuencia de mordida-1_11: 8543624365213668801
+      Sabueso egipcio_ secuencia de mordida-1_2: -8006259794117552764
+      Sabueso egipcio_ secuencia de mordida-1_3: 2021740642817812754
+      Sabueso egipcio_ secuencia de mordida-1_4: -5322742614479103736
+      Sabueso egipcio_ secuencia de mordida-1_5: 6686602849217427334
+      Sabueso egipcio_ secuencia de mordida-1_6: 6887584776960871332
+      Sabueso egipcio_ secuencia de mordida-1_7: -8501016592311548768
+      Sabueso egipcio_ secuencia de mordida-1_8: -3240065709464227945
+      Sabueso egipcio_ secuencia de mordida-1_9: 6566751593506582655
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

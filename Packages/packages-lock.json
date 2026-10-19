@@ -1,5 +1,12 @@
 {
   "dependencies": {
+    "com.spoiledcat.git": {
+      "version": "https://github.com/spoiledcat/git-for-unity.git#packages/com.spoiledcat.git/latest",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {},
+      "hash": "3c2f0cb915f1b307e72082f9b263549e9006b04f"
+    },
     "com.unity.2d.animation": {
       "version": "13.0.6",
       "depth": 0,
