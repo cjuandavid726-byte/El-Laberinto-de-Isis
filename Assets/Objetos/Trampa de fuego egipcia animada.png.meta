@@ -1,0 +1,316 @@
+fileFormatVersion: 2
+guid: 4c740247558b980428d9ea4080548416
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -169535296320998425
+    second: Trampa de fuego egipcia animada_0
+  - first:
+      213: 3197771559923293992
+    second: Trampa de fuego egipcia animada_1
+  - first:
+      213: -8149294422510521541
+    second: Trampa de fuego egipcia animada_2
+  - first:
+      213: -1986306089083723150
+    second: Trampa de fuego egipcia animada_3
+  - first:
+      213: -3307021314469490588
+    second: Trampa de fuego egipcia animada_4
+  - first:
+      213: 3089908101581193557
+    second: Trampa de fuego egipcia animada_5
+  - first:
+      213: 4732855624803289455
+    second: Trampa de fuego egipcia animada_6
+  - first:
+      213: 8273525593439919279
+    second: Trampa de fuego egipcia animada_7
+  - first:
+      213: -2624159520259553821
+    second: Trampa de fuego egipcia animada_8
+  - first:
+      213: 3867330966232654398
+    second: Trampa de fuego egipcia animada_9
+  - first:
+      213: -3972827430740854173
+    second: Trampa de fuego egipcia animada_10
+  - first:
+      213: 8466933764320226151
+    second: Trampa de fuego egipcia animada_11
+  - first:
+      213: -6071800389831214578
+    second: Trampa de fuego egipcia animada_12
+  - first:
+      213: 4831108278030324697
+    second: Trampa de fuego egipcia animada_13
+  - first:
+      213: -6287579649477374223
+    second: Trampa de fuego egipcia animada_14
+  - first:
+      213: -5233530288314729056
+    second: Trampa de fuego egipcia animada_15
+  - first:
+      213: -1212282414272334666
+    second: Trampa de fuego egipcia animada_16
+  - first:
+      213: -4170214180018244881
+    second: Trampa de fuego egipcia animada_17
+  - first:
+      213: 7460497433823876177
+    second: Trampa de fuego egipcia animada_18
+  - first:
+      213: 6713034428380994466
+    second: Trampa de fuego egipcia animada_19
+  - first:
+      213: -6801232220803180690
+    second: Trampa de fuego egipcia animada_20
+  - first:
+      213: 2328626033006996827
+    second: Trampa de fuego egipcia animada_21
+  - first:
+      213: -6386410631609989870
+    second: Trampa de fuego egipcia animada_22
+  - first:
+      213: 7953670331011131873
+    second: Trampa de fuego egipcia animada_23
+  - first:
+      213: 8463509167735905277
+    second: Trampa de fuego egipcia animada_24
+  - first:
+      213: -1187083575168248246
+    second: Trampa de fuego egipcia animada_25
+  - first:
+      213: -4148589903472208043
+    second: Trampa de fuego egipcia animada_26
+  - first:
+      213: 3481172553220804878
+    second: Trampa de fuego egipcia animada_27
+  - first:
+      213: -8974899773957630536
+    second: Trampa de fuego egipcia animada_28
+  - first:
+      213: -8179982988860375934
+    second: Trampa de fuego egipcia animada_29
+  - first:
+      213: -7530607518011678952
+    second: Trampa de fuego egipcia animada_30
+  - first:
+      213: 6791686104978281073
+    second: Trampa de fuego egipcia animada_31
+  - first:
+      213: -1295207663545485542
+    second: Trampa de fuego egipcia animada_32
+  - first:
+      213: 2159721182831009370
+    second: Trampa de fuego egipcia animada_33
+  - first:
+      213: -8717093218412073355
+    second: Trampa de fuego egipcia animada_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Trampa de fuego egipcia animada_0
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 710
+        width: 549
+        height: 429
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e375e5db80b5adf0800000000000000
+      internalID: -169535296320998425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trampa de fuego egipcia animada_1
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 707
+        width: 549
+        height: 409
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82f131e8a44c06c20800000000000000
+      internalID: 3197771559923293992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trampa de fuego egipcia animada_2
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 91
+        width: 541
+        height: 434
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b33303846e3e7ee80800000000000000
+      internalID: -8149294422510521541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trampa de fuego egipcia animada_3
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 82
+        width: 552
+        height: 450
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27228f8c2293f64e0800000000000000
+      internalID: -1986306089083723150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d219eadf30641f3419a4a20bd7ba16e8
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":2.0,"y":2.0},"gridSpriteSize":{"x":627.0,"y":627.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Trampa de fuego egipcia animada_0: -169535296320998425
+      Trampa de fuego egipcia animada_1: 3197771559923293992
+      Trampa de fuego egipcia animada_2: -8149294422510521541
+      Trampa de fuego egipcia animada_3: -1986306089083723150
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

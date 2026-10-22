@@ -1,0 +1,283 @@
+fileFormatVersion: 2
+guid: 111126c575f65fb4190cdbfeb0fa34bf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4595586596452623513
+    second: Mariposa turquesa en vuelo-3_0
+  - first:
+      213: -8467471232398923272
+    second: Mariposa turquesa en vuelo-3_1
+  - first:
+      213: 8084871003116550686
+    second: Mariposa turquesa en vuelo-3_2
+  - first:
+      213: -1724098948332033847
+    second: Mariposa turquesa en vuelo-3_3
+  - first:
+      213: 1369080203337524340
+    second: Mariposa turquesa en vuelo-3_4
+  - first:
+      213: -2789266245090877556
+    second: Mariposa turquesa en vuelo-3_5
+  - first:
+      213: -8826330930622401075
+    second: Mariposa turquesa en vuelo-3_6
+  - first:
+      213: -5937228896874641249
+    second: Mariposa turquesa en vuelo-3_7
+  - first:
+      213: 8541416747239168720
+    second: Mariposa turquesa en vuelo-3_8
+  - first:
+      213: -7938884627460887496
+    second: Mariposa turquesa en vuelo-3_9
+  - first:
+      213: 1720135130243950570
+    second: Mariposa turquesa en vuelo-3_10
+  - first:
+      213: 5478745860176882022
+    second: Mariposa turquesa en vuelo-3_11
+  - first:
+      213: 55058391016669110
+    second: Mariposa turquesa en vuelo-3_12
+  - first:
+      213: -1017077531758245005
+    second: Mariposa turquesa en vuelo-3_13
+  - first:
+      213: -6207397331539076511
+    second: Mariposa turquesa en vuelo-3_14
+  - first:
+      213: 5473602215896924550
+    second: Mariposa turquesa en vuelo-3_15
+  - first:
+      213: -2052177161604001481
+    second: Mariposa turquesa en vuelo-3_16
+  - first:
+      213: -2707634793182038451
+    second: Mariposa turquesa en vuelo-3_17
+  - first:
+      213: -2714731278659312768
+    second: Mariposa turquesa en vuelo-3_18
+  - first:
+      213: -5888251699232618745
+    second: Mariposa turquesa en vuelo-3_19
+  - first:
+      213: -5555827864292845252
+    second: Mariposa turquesa en vuelo-3_20
+  - first:
+      213: -7495809175313815197
+    second: Mariposa turquesa en vuelo-3_21
+  - first:
+      213: -449185623968313464
+    second: Mariposa turquesa en vuelo-3_22
+  - first:
+      213: 6476064426528601675
+    second: Mariposa turquesa en vuelo-3_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 250
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mariposa turquesa en vuelo-3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 627
+        width: 627
+        height: 627
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76b15e7c6523930c0800000000000000
+      internalID: -4595586596452623513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mariposa turquesa en vuelo-3_1
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 627
+        width: 627
+        height: 627
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f9e507d6cf7d7a80800000000000000
+      internalID: -8467471232398923272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mariposa turquesa en vuelo-3_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 627
+        height: 627
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1a3e93875b333070800000000000000
+      internalID: 8084871003116550686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mariposa turquesa en vuelo-3_3
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 0
+        width: 627
+        height: 627
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c86b032425c218e0800000000000000
+      internalID: -1724098948332033847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f74026d5d03f49d4c94b55071776a79e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":2.0,"y":2.0},"gridSpriteSize":{"x":627.0,"y":627.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Mariposa turquesa en vuelo-3_0: -4595586596452623513
+      Mariposa turquesa en vuelo-3_1: -8467471232398923272
+      Mariposa turquesa en vuelo-3_2: 8084871003116550686
+      Mariposa turquesa en vuelo-3_3: -1724098948332033847
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

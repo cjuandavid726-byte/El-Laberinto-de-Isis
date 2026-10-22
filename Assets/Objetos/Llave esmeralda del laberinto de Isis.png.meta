@@ -1,0 +1,322 @@
+fileFormatVersion: 2
+guid: 3487971651c044c408e31c64dc012833
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1992448840831350740
+    second: Llave esmeralda del laberinto de Isis_0
+  - first:
+      213: -728732030522010291
+    second: Llave esmeralda del laberinto de Isis_1
+  - first:
+      213: 4514895537639677147
+    second: Llave esmeralda del laberinto de Isis_2
+  - first:
+      213: 4306337249199429087
+    second: Llave esmeralda del laberinto de Isis_3
+  - first:
+      213: -6302551646741052194
+    second: Llave esmeralda del laberinto de Isis_4
+  - first:
+      213: 7392050391586322824
+    second: Llave esmeralda del laberinto de Isis_5
+  - first:
+      213: 833852132112064339
+    second: Llave esmeralda del laberinto de Isis_6
+  - first:
+      213: -4624925741703636053
+    second: Llave esmeralda del laberinto de Isis_7
+  - first:
+      213: -3469483822711218088
+    second: Llave esmeralda del laberinto de Isis_8
+  - first:
+      213: -9118424334671894246
+    second: Llave esmeralda del laberinto de Isis_9
+  - first:
+      213: -5062701929841830854
+    second: Llave esmeralda del laberinto de Isis_10
+  - first:
+      213: 6171822066891378911
+    second: Llave esmeralda del laberinto de Isis_11
+  - first:
+      213: -4542753389756757227
+    second: Llave esmeralda del laberinto de Isis_12
+  - first:
+      213: -9162890320595549423
+    second: Llave esmeralda del laberinto de Isis_13
+  - first:
+      213: -1900921619180020716
+    second: Llave esmeralda del laberinto de Isis_14
+  - first:
+      213: -5860802472556420541
+    second: Llave esmeralda del laberinto de Isis_15
+  - first:
+      213: 4185282005459732572
+    second: Llave esmeralda del laberinto de Isis_16
+  - first:
+      213: 4269640871003496099
+    second: Llave esmeralda del laberinto de Isis_17
+  - first:
+      213: 3308169901490266040
+    second: Llave esmeralda del laberinto de Isis_18
+  - first:
+      213: -8848953753875286898
+    second: Llave esmeralda del laberinto de Isis_19
+  - first:
+      213: 5791690606639215412
+    second: Llave esmeralda del laberinto de Isis_20
+  - first:
+      213: -127134097543108156
+    second: Llave esmeralda del laberinto de Isis_21
+  - first:
+      213: 7685706765840592508
+    second: Llave esmeralda del laberinto de Isis_22
+  - first:
+      213: -3501632227482018679
+    second: Llave esmeralda del laberinto de Isis_23
+  - first:
+      213: 3844099903655547745
+    second: Llave esmeralda del laberinto de Isis_24
+  - first:
+      213: 6893991871058335088
+    second: Llave esmeralda del laberinto de Isis_25
+  - first:
+      213: 7152368464046975627
+    second: Llave esmeralda del laberinto de Isis_26
+  - first:
+      213: -7416862388063539504
+    second: Llave esmeralda del laberinto de Isis_27
+  - first:
+      213: 7097790790071758831
+    second: Llave esmeralda del laberinto de Isis_28
+  - first:
+      213: -6674881750408762247
+    second: Llave esmeralda del laberinto de Isis_29
+  - first:
+      213: -419919337500462671
+    second: Llave esmeralda del laberinto de Isis_30
+  - first:
+      213: 5711050503629436862
+    second: Llave esmeralda del laberinto de Isis_31
+  - first:
+      213: -3525258618137106380
+    second: Llave esmeralda del laberinto de Isis_32
+  - first:
+      213: 4971680935639027850
+    second: Llave esmeralda del laberinto de Isis_33
+  - first:
+      213: -6772678013124998250
+    second: Llave esmeralda del laberinto de Isis_34
+  - first:
+      213: 1208491874661720403
+    second: Llave esmeralda del laberinto de Isis_35
+  - first:
+      213: 1278511197726548072
+    second: Llave esmeralda del laberinto de Isis_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 250
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Llave esmeralda del laberinto de Isis_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 627
+        width: 627
+        height: 627
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c28cb11f5566954e0800000000000000
+      internalID: -1992448840831350740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Llave esmeralda del laberinto de Isis_1
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 627
+        width: 627
+        height: 627
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d455948441603e5f0800000000000000
+      internalID: -728732030522010291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Llave esmeralda del laberinto de Isis_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 627
+        height: 627
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdc520f029128ae30800000000000000
+      internalID: 4514895537639677147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Llave esmeralda del laberinto de Isis_3
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 0
+        width: 627
+        height: 627
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd5909589ee23cb30800000000000000
+      internalID: 4306337249199429087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 350c8e37bf3657e42af201c57e21d6a6
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":2.0,"y":2.0},"gridSpriteSize":{"x":627.0,"y":627.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Llave esmeralda del laberinto de Isis_0: -1992448840831350740
+      Llave esmeralda del laberinto de Isis_1: -728732030522010291
+      Llave esmeralda del laberinto de Isis_2: 4514895537639677147
+      Llave esmeralda del laberinto de Isis_3: 4306337249199429087
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

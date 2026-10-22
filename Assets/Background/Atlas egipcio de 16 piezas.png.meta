@@ -235,13 +235,13 @@ TextureImporter:
       name: Atlas egipcio de 16 piezas_6
       rect:
         serializedVersion: 2
-        x: 626
+        x: 631
         y: 608
-        width: 313
-        height: 303
+        width: 308
+        height: 287
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
+      border: {x: 3, y: 12, z: 26, w: 0}
       customData: 
       outline: []
       physicsShape: []

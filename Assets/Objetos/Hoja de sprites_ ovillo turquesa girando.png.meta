@@ -1,0 +1,450 @@
+fileFormatVersion: 2
+guid: 67ba95184bd023c499b9c924ba5f4f75
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8216938063281584271
+    second: Hoja de sprites_ ovillo turquesa girando_0
+  - first:
+      213: 5698074796012007682
+    second: Hoja de sprites_ ovillo turquesa girando_1
+  - first:
+      213: 5776898053084626321
+    second: Hoja de sprites_ ovillo turquesa girando_2
+  - first:
+      213: -7237817327600067559
+    second: Hoja de sprites_ ovillo turquesa girando_3
+  - first:
+      213: 7819873722656287340
+    second: Hoja de sprites_ ovillo turquesa girando_4
+  - first:
+      213: 5837048057907937116
+    second: Hoja de sprites_ ovillo turquesa girando_5
+  - first:
+      213: -3660177059514349908
+    second: Hoja de sprites_ ovillo turquesa girando_6
+  - first:
+      213: -5666023027710443231
+    second: Hoja de sprites_ ovillo turquesa girando_7
+  - first:
+      213: -3843788502389686801
+    second: Hoja de sprites_ ovillo turquesa girando_8
+  - first:
+      213: -3007407613004491991
+    second: Hoja de sprites_ ovillo turquesa girando_9
+  - first:
+      213: -6068329022789732326
+    second: Hoja de sprites_ ovillo turquesa girando_10
+  - first:
+      213: 3181295268609575756
+    second: Hoja de sprites_ ovillo turquesa girando_11
+  - first:
+      213: 360498908399234624
+    second: Hoja de sprites_ ovillo turquesa girando_12
+  - first:
+      213: 5845328742425336024
+    second: Hoja de sprites_ ovillo turquesa girando_13
+  - first:
+      213: 5888736714124958792
+    second: Hoja de sprites_ ovillo turquesa girando_14
+  - first:
+      213: -8740045878976983901
+    second: Hoja de sprites_ ovillo turquesa girando_15
+  - first:
+      213: -3497129450538022659
+    second: Hoja de sprites_ ovillo turquesa girando_16
+  - first:
+      213: -300857585566298018
+    second: Hoja de sprites_ ovillo turquesa girando_17
+  - first:
+      213: 308953588756516293
+    second: Hoja de sprites_ ovillo turquesa girando_18
+  - first:
+      213: 2221310664390477304
+    second: Hoja de sprites_ ovillo turquesa girando_19
+  - first:
+      213: -508272576433437344
+    second: Hoja de sprites_ ovillo turquesa girando_20
+  - first:
+      213: 3882318050601194643
+    second: Hoja de sprites_ ovillo turquesa girando_21
+  - first:
+      213: -3121052956774758656
+    second: Hoja de sprites_ ovillo turquesa girando_22
+  - first:
+      213: 447285114735851760
+    second: Hoja de sprites_ ovillo turquesa girando_23
+  - first:
+      213: 106438425653732812
+    second: Hoja de sprites_ ovillo turquesa girando_24
+  - first:
+      213: -7469997717091371806
+    second: Hoja de sprites_ ovillo turquesa girando_25
+  - first:
+      213: -2664676700580057379
+    second: Hoja de sprites_ ovillo turquesa girando_26
+  - first:
+      213: 7100703379959415266
+    second: Hoja de sprites_ ovillo turquesa girando_27
+  - first:
+      213: 3521401549979668008
+    second: Hoja de sprites_ ovillo turquesa girando_28
+  - first:
+      213: -4624671498347039150
+    second: Hoja de sprites_ ovillo turquesa girando_29
+  - first:
+      213: -4934923360269719367
+    second: Hoja de sprites_ ovillo turquesa girando_30
+  - first:
+      213: -7738078100902607548
+    second: Hoja de sprites_ ovillo turquesa girando_31
+  - first:
+      213: -4267581045916665832
+    second: Hoja de sprites_ ovillo turquesa girando_32
+  - first:
+      213: 1276726450649229475
+    second: Hoja de sprites_ ovillo turquesa girando_33
+  - first:
+      213: -6955949342459313341
+    second: Hoja de sprites_ ovillo turquesa girando_34
+  - first:
+      213: -3786740226854045630
+    second: Hoja de sprites_ ovillo turquesa girando_35
+  - first:
+      213: -3936918311616654771
+    second: Hoja de sprites_ ovillo turquesa girando_36
+  - first:
+      213: -3979142658661694554
+    second: Hoja de sprites_ ovillo turquesa girando_37
+  - first:
+      213: -7698443501721688176
+    second: Hoja de sprites_ ovillo turquesa girando_38
+  - first:
+      213: 3875017242085162663
+    second: Hoja de sprites_ ovillo turquesa girando_39
+  - first:
+      213: 6080959080387212954
+    second: Hoja de sprites_ ovillo turquesa girando_40
+  - first:
+      213: -8530138288676080069
+    second: Hoja de sprites_ ovillo turquesa girando_41
+  - first:
+      213: 3049553862590032065
+    second: Hoja de sprites_ ovillo turquesa girando_42
+  - first:
+      213: 4423767654016973953
+    second: Hoja de sprites_ ovillo turquesa girando_43
+  - first:
+      213: -4259949954511789246
+    second: Hoja de sprites_ ovillo turquesa girando_44
+  - first:
+      213: -8128384433539858063
+    second: Hoja de sprites_ ovillo turquesa girando_45
+  - first:
+      213: -2096206179678381581
+    second: Hoja de sprites_ ovillo turquesa girando_46
+  - first:
+      213: -18185939277100596
+    second: Hoja de sprites_ ovillo turquesa girando_47
+  - first:
+      213: -7727886073974603320
+    second: Hoja de sprites_ ovillo turquesa girando_48
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Hoja de sprites_ ovillo turquesa girando_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 444
+        width: 443
+        height: 443
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17707bcdd5297fd80800000000000000
+      internalID: -8216938063281584271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de sprites_ ovillo turquesa girando_1
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 444
+        width: 443
+        height: 443
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 201f6e756d0a31f40800000000000000
+      internalID: 5698074796012007682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de sprites_ ovillo turquesa girando_2
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 444
+        width: 443
+        height: 443
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19d31c50c2aab2050800000000000000
+      internalID: 5776898053084626321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de sprites_ ovillo turquesa girando_3
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 444
+        width: 443
+        height: 443
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91c1b37fc7b1e8b90800000000000000
+      internalID: -7237817327600067559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de sprites_ ovillo turquesa girando_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1
+        width: 443
+        height: 443
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6ae65328b5c58c60800000000000000
+      internalID: 7819873722656287340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de sprites_ ovillo turquesa girando_5
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 1
+        width: 443
+        height: 443
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5f7c7c584c510150800000000000000
+      internalID: 5837048057907937116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de sprites_ ovillo turquesa girando_6
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 1
+        width: 443
+        height: 443
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca60d985b50743dc0800000000000000
+      internalID: -3660177059514349908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de sprites_ ovillo turquesa girando_7
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 1
+        width: 443
+        height: 443
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 121c220831e3e51b0800000000000000
+      internalID: -5666023027710443231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: defc38caa9a00de439053f0aede79786
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":2.0},"gridSpriteSize":{"x":443.0,"y":443.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Hoja de sprites_ ovillo turquesa girando_0: -8216938063281584271
+      Hoja de sprites_ ovillo turquesa girando_1: 5698074796012007682
+      Hoja de sprites_ ovillo turquesa girando_2: 5776898053084626321
+      Hoja de sprites_ ovillo turquesa girando_3: -7237817327600067559
+      Hoja de sprites_ ovillo turquesa girando_4: 7819873722656287340
+      Hoja de sprites_ ovillo turquesa girando_5: 5837048057907937116
+      Hoja de sprites_ ovillo turquesa girando_6: -3660177059514349908
+      Hoja de sprites_ ovillo turquesa girando_7: -5666023027710443231
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -17,11 +17,11 @@ public class DamageOnContact : MonoBehaviour
     }
     void Hit(Collider2D other)
     {
-         animator.SetBool("Atacando", true);
+         
         if (!other.CompareTag("Player")) return;
         if (other.TryGetComponent(out Health h))
             h.TakeDamage(damage, transform.position);
-           
+        animator.SetBool("Atacando", true);
     }
     
 }

@@ -1,0 +1,601 @@
+fileFormatVersion: 2
+guid: 591786fc381b0634f970d15b1aab90b1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2664921164853859961
+    second: Llave de fuego egipcia giratoria-2_0
+  - first:
+      213: 8173114009462608308
+    second: Llave de fuego egipcia giratoria-2_1
+  - first:
+      213: 6710940705963273911
+    second: Llave de fuego egipcia giratoria-2_2
+  - first:
+      213: -4652298960169649092
+    second: Llave de fuego egipcia giratoria-2_3
+  - first:
+      213: 2352918083965569013
+    second: Llave de fuego egipcia giratoria-2_4
+  - first:
+      213: 7571489884535304554
+    second: Llave de fuego egipcia giratoria-2_5
+  - first:
+      213: -5890902807565101631
+    second: Llave de fuego egipcia giratoria-2_6
+  - first:
+      213: 2280258826483044564
+    second: Llave de fuego egipcia giratoria-2_7
+  - first:
+      213: -7461097202840443194
+    second: Llave de fuego egipcia giratoria-2_8
+  - first:
+      213: -4090784314887201793
+    second: Llave de fuego egipcia giratoria-2_9
+  - first:
+      213: -5014960964293453654
+    second: Llave de fuego egipcia giratoria-2_10
+  - first:
+      213: 7672506563177055973
+    second: Llave de fuego egipcia giratoria-2_11
+  - first:
+      213: 1583327083886730047
+    second: Llave de fuego egipcia giratoria-2_12
+  - first:
+      213: -2263722033442412253
+    second: Llave de fuego egipcia giratoria-2_13
+  - first:
+      213: -8871345249646921639
+    second: Llave de fuego egipcia giratoria-2_14
+  - first:
+      213: 6285451095071250636
+    second: Llave de fuego egipcia giratoria-2_15
+  - first:
+      213: 6765583498581728990
+    second: Llave de fuego egipcia giratoria-2_16
+  - first:
+      213: -1523647384499409110
+    second: Llave de fuego egipcia giratoria-2_17
+  - first:
+      213: -4048613525704125983
+    second: Llave de fuego egipcia giratoria-2_18
+  - first:
+      213: 6183112851922356496
+    second: Llave de fuego egipcia giratoria-2_19
+  - first:
+      213: 8940749097201701542
+    second: Llave de fuego egipcia giratoria-2_20
+  - first:
+      213: -5452751748889619814
+    second: Llave de fuego egipcia giratoria-2_21
+  - first:
+      213: -7482677322532207564
+    second: Llave de fuego egipcia giratoria-2_22
+  - first:
+      213: -9158323602879552871
+    second: Llave de fuego egipcia giratoria-2_23
+  - first:
+      213: -6498662945773039322
+    second: Llave de fuego egipcia giratoria-2_24
+  - first:
+      213: -4359469386031529476
+    second: Llave de fuego egipcia giratoria-2_25
+  - first:
+      213: -3217561738597435985
+    second: Llave de fuego egipcia giratoria-2_26
+  - first:
+      213: -9200156993148631805
+    second: Llave de fuego egipcia giratoria-2_27
+  - first:
+      213: 84045257388863385
+    second: Llave de fuego egipcia giratoria-2_28
+  - first:
+      213: 2873830698446423829
+    second: Llave de fuego egipcia giratoria-2_29
+  - first:
+      213: -5098216337786538590
+    second: Llave de fuego egipcia giratoria-2_30
+  - first:
+      213: -5593930371633680065
+    second: Llave de fuego egipcia giratoria-2_31
+  - first:
+      213: -3907532787991199436
+    second: Llave de fuego egipcia giratoria-2_32
+  - first:
+      213: -6834171727152398902
+    second: Llave de fuego egipcia giratoria-2_33
+  - first:
+      213: 8461633068640288733
+    second: Llave de fuego egipcia giratoria-2_34
+  - first:
+      213: 3541857846789665150
+    second: Llave de fuego egipcia giratoria-2_35
+  - first:
+      213: -644267815478757337
+    second: Llave de fuego egipcia giratoria-2_36
+  - first:
+      213: 2478992932162359296
+    second: Llave de fuego egipcia giratoria-2_37
+  - first:
+      213: -7660571683888681002
+    second: Llave de fuego egipcia giratoria-2_38
+  - first:
+      213: -7387336534582666477
+    second: Llave de fuego egipcia giratoria-2_39
+  - first:
+      213: 6961444896756401598
+    second: Llave de fuego egipcia giratoria-2_40
+  - first:
+      213: -6400806349200863356
+    second: Llave de fuego egipcia giratoria-2_41
+  - first:
+      213: 5559736880262816016
+    second: Llave de fuego egipcia giratoria-2_42
+  - first:
+      213: -4685705132386785805
+    second: Llave de fuego egipcia giratoria-2_43
+  - first:
+      213: 6555405885312775439
+    second: Llave de fuego egipcia giratoria-2_44
+  - first:
+      213: -6807445163767880847
+    second: Llave de fuego egipcia giratoria-2_45
+  - first:
+      213: -4405777944248874973
+    second: Llave de fuego egipcia giratoria-2_46
+  - first:
+      213: 2729890841715843545
+    second: Llave de fuego egipcia giratoria-2_47
+  - first:
+      213: -5455523827943381643
+    second: Llave de fuego egipcia giratoria-2_48
+  - first:
+      213: -541273140093084367
+    second: Llave de fuego egipcia giratoria-2_49
+  - first:
+      213: 4260333725106004546
+    second: Llave de fuego egipcia giratoria-2_50
+  - first:
+      213: 2645203001207759479
+    second: Llave de fuego egipcia giratoria-2_51
+  - first:
+      213: -1846305689923033374
+    second: Llave de fuego egipcia giratoria-2_52
+  - first:
+      213: 7376661489282584922
+    second: Llave de fuego egipcia giratoria-2_53
+  - first:
+      213: -8391360480668023895
+    second: Llave de fuego egipcia giratoria-2_54
+  - first:
+      213: -4036742835669868408
+    second: Llave de fuego egipcia giratoria-2_55
+  - first:
+      213: 8704330209494995422
+    second: Llave de fuego egipcia giratoria-2_56
+  - first:
+      213: 4409086224566069013
+    second: Llave de fuego egipcia giratoria-2_57
+  - first:
+      213: 1784909695196487646
+    second: Llave de fuego egipcia giratoria-2_58
+  - first:
+      213: -2914491272691445509
+    second: Llave de fuego egipcia giratoria-2_59
+  - first:
+      213: -581550689087001144
+    second: Llave de fuego egipcia giratoria-2_60
+  - first:
+      213: 5750739014088372981
+    second: Llave de fuego egipcia giratoria-2_61
+  - first:
+      213: 7098553185156170018
+    second: Llave de fuego egipcia giratoria-2_62
+  - first:
+      213: 7771574749718620055
+    second: Llave de fuego egipcia giratoria-2_63
+  - first:
+      213: 2999180311997575662
+    second: Llave de fuego egipcia giratoria-2_64
+  - first:
+      213: 5921755490405049478
+    second: Llave de fuego egipcia giratoria-2_65
+  - first:
+      213: 8578569109541810947
+    second: Llave de fuego egipcia giratoria-2_66
+  - first:
+      213: -8229423431998351905
+    second: Llave de fuego egipcia giratoria-2_67
+  - first:
+      213: 3509066688301691427
+    second: Llave de fuego egipcia giratoria-2_68
+  - first:
+      213: -8741552660884897104
+    second: Llave de fuego egipcia giratoria-2_69
+  - first:
+      213: 2043578356733135023
+    second: Llave de fuego egipcia giratoria-2_70
+  - first:
+      213: -2121928230106873115
+    second: Llave de fuego egipcia giratoria-2_71
+  - first:
+      213: -2634827253285781781
+    second: Llave de fuego egipcia giratoria-2_72
+  - first:
+      213: 649212533095682784
+    second: Llave de fuego egipcia giratoria-2_73
+  - first:
+      213: 2038959024899464769
+    second: Llave de fuego egipcia giratoria-2_74
+  - first:
+      213: -1015723575480973807
+    second: Llave de fuego egipcia giratoria-2_75
+  - first:
+      213: 1078472492521686296
+    second: Llave de fuego egipcia giratoria-2_76
+  - first:
+      213: -7853136792533433380
+    second: Llave de fuego egipcia giratoria-2_77
+  - first:
+      213: 7303783411218398926
+    second: Llave de fuego egipcia giratoria-2_78
+  - first:
+      213: -6865933867601269051
+    second: Llave de fuego egipcia giratoria-2_79
+  - first:
+      213: 7849295474530392059
+    second: Llave de fuego egipcia giratoria-2_80
+  - first:
+      213: 7133186484884915591
+    second: Llave de fuego egipcia giratoria-2_81
+  - first:
+      213: 3976591089106073303
+    second: Llave de fuego egipcia giratoria-2_82
+  - first:
+      213: 4895849970048848338
+    second: Llave de fuego egipcia giratoria-2_83
+  - first:
+      213: 705171595616891989
+    second: Llave de fuego egipcia giratoria-2_84
+  - first:
+      213: -8518852487946117841
+    second: Llave de fuego egipcia giratoria-2_85
+  - first:
+      213: -120525296992912679
+    second: Llave de fuego egipcia giratoria-2_86
+  - first:
+      213: -900660308042215638
+    second: Llave de fuego egipcia giratoria-2_87
+  - first:
+      213: 5750352357069183009
+    second: Llave de fuego egipcia giratoria-2_88
+  - first:
+      213: -2174170721468205592
+    second: Llave de fuego egipcia giratoria-2_89
+  - first:
+      213: -1632561413152053376
+    second: Llave de fuego egipcia giratoria-2_90
+  - first:
+      213: -3708972183938876310
+    second: Llave de fuego egipcia giratoria-2_91
+  - first:
+      213: -5362689304545071142
+    second: Llave de fuego egipcia giratoria-2_92
+  - first:
+      213: -8201929779442859530
+    second: Llave de fuego egipcia giratoria-2_93
+  - first:
+      213: -9045790062715054266
+    second: Llave de fuego egipcia giratoria-2_94
+  - first:
+      213: -8760904136462049187
+    second: Llave de fuego egipcia giratoria-2_95
+  - first:
+      213: 6978683863195312551
+    second: Llave de fuego egipcia giratoria-2_96
+  - first:
+      213: -8394352753723298161
+    second: Llave de fuego egipcia giratoria-2_97
+  - first:
+      213: -622704889338534637
+    second: Llave de fuego egipcia giratoria-2_98
+  - first:
+      213: -2969870636954860574
+    second: Llave de fuego egipcia giratoria-2_99
+  - first:
+      213: 2260581623368973710
+    second: Llave de fuego egipcia giratoria-2_100
+  - first:
+      213: -5979971951623941062
+    second: Llave de fuego egipcia giratoria-2_101
+  - first:
+      213: 4834879177193895954
+    second: Llave de fuego egipcia giratoria-2_102
+  - first:
+      213: -3630928288245852717
+    second: Llave de fuego egipcia giratoria-2_103
+  - first:
+      213: 133391657555543360
+    second: Llave de fuego egipcia giratoria-2_104
+  - first:
+      213: 279220258883563157
+    second: Llave de fuego egipcia giratoria-2_105
+  - first:
+      213: -8283740583876286666
+    second: Llave de fuego egipcia giratoria-2_106
+  - first:
+      213: 5352761571645835671
+    second: Llave de fuego egipcia giratoria-2_107
+  - first:
+      213: -4213771477273280022
+    second: Llave de fuego egipcia giratoria-2_108
+  - first:
+      213: 4512831788662447762
+    second: Llave de fuego egipcia giratoria-2_109
+  - first:
+      213: 2757515277233215068
+    second: Llave de fuego egipcia giratoria-2_110
+  - first:
+      213: -7646448311314731629
+    second: Llave de fuego egipcia giratoria-2_111
+  - first:
+      213: -2011024573392547701
+    second: Llave de fuego egipcia giratoria-2_112
+  - first:
+      213: -8806269762796199975
+    second: Llave de fuego egipcia giratoria-2_113
+  - first:
+      213: -7647737486393496942
+    second: Llave de fuego egipcia giratoria-2_114
+  - first:
+      213: 7968034993886248021
+    second: Llave de fuego egipcia giratoria-2_115
+  - first:
+      213: -1735553945781647943
+    second: Llave de fuego egipcia giratoria-2_116
+  - first:
+      213: 3018313737483633880
+    second: Llave de fuego egipcia giratoria-2_117
+  - first:
+      213: 4553002185512079154
+    second: Llave de fuego egipcia giratoria-2_118
+  - first:
+      213: -3973690767862876682
+    second: Llave de fuego egipcia giratoria-2_119
+  - first:
+      213: 7251703886145932639
+    second: Llave de fuego egipcia giratoria-2_120
+  - first:
+      213: -6148475763519414815
+    second: Llave de fuego egipcia giratoria-2_121
+  - first:
+      213: 6519321718558038895
+    second: Llave de fuego egipcia giratoria-2_122
+  - first:
+      213: 5668783769917853729
+    second: Llave de fuego egipcia giratoria-2_123
+  - first:
+      213: -4727564303004196757
+    second: Llave de fuego egipcia giratoria-2_124
+  - first:
+      213: -4560794146329696308
+    second: Llave de fuego egipcia giratoria-2_125
+  - first:
+      213: 4248346925475720159
+    second: Llave de fuego egipcia giratoria-2_126
+  - first:
+      213: 8371403243235532880
+    second: Llave de fuego egipcia giratoria-2_127
+  - first:
+      213: -3792945623283819961
+    second: Llave de fuego egipcia giratoria-2_128
+  - first:
+      213: 8037635758446622351
+    second: Llave de fuego egipcia giratoria-2_129
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 250
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Llave de fuego egipcia giratoria-2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 627
+        width: 627
+        height: 627
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 976d8891ea3bbf420800000000000000
+      internalID: 2664921164853859961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Llave de fuego egipcia giratoria-2_1
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 627
+        width: 627
+        height: 627
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b199ca73ebbc6170800000000000000
+      internalID: 8173114009462608308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Llave de fuego egipcia giratoria-2_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 627
+        height: 627
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7be66a7140d022d50800000000000000
+      internalID: 6710940705963273911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Llave de fuego egipcia giratoria-2_3
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 0
+        width: 627
+        height: 627
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3c3b22aeb6bf6fb0800000000000000
+      internalID: -4652298960169649092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4fdc084b751236945a1aaef945d181f2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":2.0,"y":2.0},"gridSpriteSize":{"x":627.0,"y":627.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Llave de fuego egipcia giratoria-2_0: 2664921164853859961
+      Llave de fuego egipcia giratoria-2_1: 8173114009462608308
+      Llave de fuego egipcia giratoria-2_2: 6710940705963273911
+      Llave de fuego egipcia giratoria-2_3: -4652298960169649092
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

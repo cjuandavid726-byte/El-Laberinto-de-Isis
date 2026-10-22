@@ -10,7 +10,7 @@ public class ScoreUI : MonoBehaviour
     {
         GameManager.Instance.OnScoreChanged += UpdateScore;
         UpdateScore(GameManager.Instance.Score);
-        highScoreText.text = $"Récord: {GameManager.Instance.HighScore}";
+        highScoreText.text = $"Record: {GameManager.Instance.HighScore}";
     }
 
     void OnDestroy()

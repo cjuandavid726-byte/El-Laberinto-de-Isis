@@ -52,7 +52,7 @@ public class GameManager : MonoBehaviour
         if (Lives <= 0) GameOver();
     }
 
-    void GameOver()
+    public void GameOver()
     {
         ended = true;
         PlayerPrefs.Save();

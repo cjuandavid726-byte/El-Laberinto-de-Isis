@@ -1,0 +1,389 @@
+fileFormatVersion: 2
+guid: 73a78607efea65c47818f18901258615
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -413714296618468057
+    second: Sprites egipcios_ luces en vista frontal_0
+  - first:
+      213: -7357340788868321535
+    second: Sprites egipcios_ luces en vista frontal_1
+  - first:
+      213: -5740366108411484176
+    second: Sprites egipcios_ luces en vista frontal_2
+  - first:
+      213: 7211988367119351961
+    second: Sprites egipcios_ luces en vista frontal_3
+  - first:
+      213: 777575382058912346
+    second: Sprites egipcios_ luces en vista frontal_4
+  - first:
+      213: -6978033577715875883
+    second: Sprites egipcios_ luces en vista frontal_5
+  - first:
+      213: -6687414943529632840
+    second: Sprites egipcios_ luces en vista frontal_6
+  - first:
+      213: 8709194160653619215
+    second: Sprites egipcios_ luces en vista frontal_7
+  - first:
+      213: 3632790572998910462
+    second: Sprites egipcios_ luces en vista frontal_8
+  - first:
+      213: -8225168349556796328
+    second: Sprites egipcios_ luces en vista frontal_9
+  - first:
+      213: 4331731912565677822
+    second: Sprites egipcios_ luces en vista frontal_10
+  - first:
+      213: 1639846740734691896
+    second: Sprites egipcios_ luces en vista frontal_11
+  - first:
+      213: -7214454829077687313
+    second: Sprites egipcios_ luces en vista frontal_12
+  - first:
+      213: 239801928649130280
+    second: Sprites egipcios_ luces en vista frontal_13
+  - first:
+      213: -8753352556585161203
+    second: Sprites egipcios_ luces en vista frontal_14
+  - first:
+      213: -8611528987950777975
+    second: Sprites egipcios_ luces en vista frontal_15
+  - first:
+      213: 4754095625076672882
+    second: Sprites egipcios_ luces en vista frontal_16
+  - first:
+      213: -1400522536705156886
+    second: Sprites egipcios_ luces en vista frontal_17
+  - first:
+      213: -8811564546530568064
+    second: Sprites egipcios_ luces en vista frontal_18
+  - first:
+      213: -5001897585759223853
+    second: Sprites egipcios_ luces en vista frontal_19
+  - first:
+      213: -5506329186883502717
+    second: Sprites egipcios_ luces en vista frontal_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sprites egipcios_ luces en vista frontal_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 836
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72d3e870a01324af0800000000000000
+      internalID: -413714296618468057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites egipcios_ luces en vista frontal_1
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 836
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10fe20c888975e990800000000000000
+      internalID: -7357340788868321535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites egipcios_ luces en vista frontal_2
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 836
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f7217b207f1650b0800000000000000
+      internalID: -5740366108411484176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites egipcios_ luces en vista frontal_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 418
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 990066a8531261460800000000000000
+      internalID: 7211988367119351961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites egipcios_ luces en vista frontal_4
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 418
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5ac5b1b0b08aca00800000000000000
+      internalID: 777575382058912346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites egipcios_ luces en vista frontal_5
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 418
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5df3f79ae6b092f90800000000000000
+      internalID: -6978033577715875883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites egipcios_ luces en vista frontal_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bbf6415a878133a0800000000000000
+      internalID: -6687414943529632840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites egipcios_ luces en vista frontal_7
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 0
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f005aa122f54dd870800000000000000
+      internalID: 8709194160653619215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites egipcios_ luces en vista frontal_8
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 0
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef1ecfe57c34a6230800000000000000
+      internalID: 3632790572998910462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a718aa2cb461aae428003ae578fc4844
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":3.0},"gridSpriteSize":{"x":418.0,"y":418.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Sprites egipcios_ luces en vista frontal_0: -413714296618468057
+      Sprites egipcios_ luces en vista frontal_1: -7357340788868321535
+      Sprites egipcios_ luces en vista frontal_2: -5740366108411484176
+      Sprites egipcios_ luces en vista frontal_3: 7211988367119351961
+      Sprites egipcios_ luces en vista frontal_4: 777575382058912346
+      Sprites egipcios_ luces en vista frontal_5: -6978033577715875883
+      Sprites egipcios_ luces en vista frontal_6: -6687414943529632840
+      Sprites egipcios_ luces en vista frontal_7: 8709194160653619215
+      Sprites egipcios_ luces en vista frontal_8: 3632790572998910462
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

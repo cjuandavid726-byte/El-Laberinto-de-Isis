@@ -1,0 +1,4615 @@
+fileFormatVersion: 2
+guid: 237d51d6182181e419b79f9f825f2663
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8130109652931692616
+    second: Foso de agua egipcio animado_0
+  - first:
+      213: -2680086715761502583
+    second: Foso de agua egipcio animado_1
+  - first:
+      213: -5485745437313842934
+    second: Foso de agua egipcio animado_2
+  - first:
+      213: 2057487840518284005
+    second: Foso de agua egipcio animado_3
+  - first:
+      213: 5855462070209504790
+    second: Foso de agua egipcio animado_4
+  - first:
+      213: -4404364084078690800
+    second: Foso de agua egipcio animado_5
+  - first:
+      213: 6996073921465742507
+    second: Foso de agua egipcio animado_6
+  - first:
+      213: -3782289815357635423
+    second: Foso de agua egipcio animado_7
+  - first:
+      213: 4837141493289746672
+    second: Foso de agua egipcio animado_8
+  - first:
+      213: 5698451446468306009
+    second: Foso de agua egipcio animado_9
+  - first:
+      213: -2195667737452271101
+    second: Foso de agua egipcio animado_10
+  - first:
+      213: 5830880505104795318
+    second: Foso de agua egipcio animado_11
+  - first:
+      213: 4154904514325643360
+    second: Foso de agua egipcio animado_12
+  - first:
+      213: 8197711436073155242
+    second: Foso de agua egipcio animado_13
+  - first:
+      213: 3292732768341204188
+    second: Foso de agua egipcio animado_14
+  - first:
+      213: -1883257334337862801
+    second: Foso de agua egipcio animado_15
+  - first:
+      213: 268362262888009259
+    second: Foso de agua egipcio animado_16
+  - first:
+      213: 5737624240572617069
+    second: Foso de agua egipcio animado_17
+  - first:
+      213: 4400231532784119701
+    second: Foso de agua egipcio animado_18
+  - first:
+      213: -3365710440459094540
+    second: Foso de agua egipcio animado_19
+  - first:
+      213: -7414335442321008326
+    second: Foso de agua egipcio animado_20
+  - first:
+      213: -6818476414537820358
+    second: Foso de agua egipcio animado_21
+  - first:
+      213: -4594164068500661933
+    second: Foso de agua egipcio animado_22
+  - first:
+      213: 6290805261400308368
+    second: Foso de agua egipcio animado_23
+  - first:
+      213: -4805704375926990332
+    second: Foso de agua egipcio animado_24
+  - first:
+      213: 916232103440749002
+    second: Foso de agua egipcio animado_25
+  - first:
+      213: 8814598177407803984
+    second: Foso de agua egipcio animado_26
+  - first:
+      213: -5568188709877463710
+    second: Foso de agua egipcio animado_27
+  - first:
+      213: -6342196240019504122
+    second: Foso de agua egipcio animado_28
+  - first:
+      213: 149862060677503151
+    second: Foso de agua egipcio animado_29
+  - first:
+      213: -4163855328151014669
+    second: Foso de agua egipcio animado_30
+  - first:
+      213: -7434631557299051549
+    second: Foso de agua egipcio animado_31
+  - first:
+      213: -2224908306591776315
+    second: Foso de agua egipcio animado_32
+  - first:
+      213: -8444019806381658826
+    second: Foso de agua egipcio animado_33
+  - first:
+      213: -1713577951374140468
+    second: Foso de agua egipcio animado_34
+  - first:
+      213: -7290556234070742607
+    second: Foso de agua egipcio animado_35
+  - first:
+      213: 2917079940213703541
+    second: Foso de agua egipcio animado_36
+  - first:
+      213: -3447084240264713251
+    second: Foso de agua egipcio animado_37
+  - first:
+      213: 1230783009798306370
+    second: Foso de agua egipcio animado_38
+  - first:
+      213: 2914823395301234495
+    second: Foso de agua egipcio animado_39
+  - first:
+      213: -5831352316719013041
+    second: Foso de agua egipcio animado_40
+  - first:
+      213: -915170851295357660
+    second: Foso de agua egipcio animado_41
+  - first:
+      213: 2651129754520980360
+    second: Foso de agua egipcio animado_42
+  - first:
+      213: -3858127725814360290
+    second: Foso de agua egipcio animado_43
+  - first:
+      213: 4833200753069270556
+    second: Foso de agua egipcio animado_44
+  - first:
+      213: -8386748720200537569
+    second: Foso de agua egipcio animado_45
+  - first:
+      213: -3630035576982275725
+    second: Foso de agua egipcio animado_46
+  - first:
+      213: -5971487004200241837
+    second: Foso de agua egipcio animado_47
+  - first:
+      213: 4116715897631388458
+    second: Foso de agua egipcio animado_48
+  - first:
+      213: -4078675865555662783
+    second: Foso de agua egipcio animado_49
+  - first:
+      213: 8395461408799140020
+    second: Foso de agua egipcio animado_50
+  - first:
+      213: -7132433757581938445
+    second: Foso de agua egipcio animado_51
+  - first:
+      213: 2835522624298795974
+    second: Foso de agua egipcio animado_52
+  - first:
+      213: -6754519905046311144
+    second: Foso de agua egipcio animado_53
+  - first:
+      213: -2642683885103528564
+    second: Foso de agua egipcio animado_54
+  - first:
+      213: 7234810582447851666
+    second: Foso de agua egipcio animado_55
+  - first:
+      213: -8835212427581708159
+    second: Foso de agua egipcio animado_56
+  - first:
+      213: 6551199642405874420
+    second: Foso de agua egipcio animado_57
+  - first:
+      213: 7333589530353660905
+    second: Foso de agua egipcio animado_58
+  - first:
+      213: 690043597742110174
+    second: Foso de agua egipcio animado_59
+  - first:
+      213: 8242521807169696875
+    second: Foso de agua egipcio animado_60
+  - first:
+      213: 2385963772682908573
+    second: Foso de agua egipcio animado_61
+  - first:
+      213: -778830438821937169
+    second: Foso de agua egipcio animado_62
+  - first:
+      213: -1870393649839545802
+    second: Foso de agua egipcio animado_63
+  - first:
+      213: 3138771653985720404
+    second: Foso de agua egipcio animado_64
+  - first:
+      213: -7380497794371653053
+    second: Foso de agua egipcio animado_65
+  - first:
+      213: -4184422614040781703
+    second: Foso de agua egipcio animado_66
+  - first:
+      213: 4812341087229816407
+    second: Foso de agua egipcio animado_67
+  - first:
+      213: -1772986367800570894
+    second: Foso de agua egipcio animado_68
+  - first:
+      213: -3367455578479726168
+    second: Foso de agua egipcio animado_69
+  - first:
+      213: -6703528496274047917
+    second: Foso de agua egipcio animado_70
+  - first:
+      213: 2747476511581580403
+    second: Foso de agua egipcio animado_71
+  - first:
+      213: -1326855660230238376
+    second: Foso de agua egipcio animado_72
+  - first:
+      213: 4220273659183478230
+    second: Foso de agua egipcio animado_73
+  - first:
+      213: -5795483274443776430
+    second: Foso de agua egipcio animado_74
+  - first:
+      213: 3820983668013351530
+    second: Foso de agua egipcio animado_75
+  - first:
+      213: -2155687183825374744
+    second: Foso de agua egipcio animado_76
+  - first:
+      213: 9131458107097548611
+    second: Foso de agua egipcio animado_77
+  - first:
+      213: -4765809706703733037
+    second: Foso de agua egipcio animado_78
+  - first:
+      213: -6261440284445272686
+    second: Foso de agua egipcio animado_79
+  - first:
+      213: 5238711948807009968
+    second: Foso de agua egipcio animado_80
+  - first:
+      213: 7439542039855395160
+    second: Foso de agua egipcio animado_81
+  - first:
+      213: -2465651388935344615
+    second: Foso de agua egipcio animado_82
+  - first:
+      213: 5183442579204340324
+    second: Foso de agua egipcio animado_83
+  - first:
+      213: 2383316419986069141
+    second: Foso de agua egipcio animado_84
+  - first:
+      213: 8751056223372994347
+    second: Foso de agua egipcio animado_85
+  - first:
+      213: -274335713155048181
+    second: Foso de agua egipcio animado_86
+  - first:
+      213: -1429363621495133145
+    second: Foso de agua egipcio animado_87
+  - first:
+      213: 5825233640254625491
+    second: Foso de agua egipcio animado_88
+  - first:
+      213: 5181735528351479316
+    second: Foso de agua egipcio animado_89
+  - first:
+      213: 7081644107026084163
+    second: Foso de agua egipcio animado_90
+  - first:
+      213: 8687746984582003508
+    second: Foso de agua egipcio animado_91
+  - first:
+      213: 1301422321272461167
+    second: Foso de agua egipcio animado_92
+  - first:
+      213: 3292467448137905058
+    second: Foso de agua egipcio animado_93
+  - first:
+      213: 2629835948510328496
+    second: Foso de agua egipcio animado_94
+  - first:
+      213: 4557108634082613830
+    second: Foso de agua egipcio animado_95
+  - first:
+      213: -3900502326586002856
+    second: Foso de agua egipcio animado_96
+  - first:
+      213: 7614867457471800414
+    second: Foso de agua egipcio animado_97
+  - first:
+      213: -5401529061879314364
+    second: Foso de agua egipcio animado_98
+  - first:
+      213: -9056649363132169669
+    second: Foso de agua egipcio animado_99
+  - first:
+      213: -8460351330663424471
+    second: Foso de agua egipcio animado_100
+  - first:
+      213: 5065647816413210077
+    second: Foso de agua egipcio animado_101
+  - first:
+      213: -4251384946997449935
+    second: Foso de agua egipcio animado_102
+  - first:
+      213: -6411898451963831504
+    second: Foso de agua egipcio animado_103
+  - first:
+      213: 5860232768903149288
+    second: Foso de agua egipcio animado_104
+  - first:
+      213: -6292905463456676267
+    second: Foso de agua egipcio animado_105
+  - first:
+      213: 3203205138550684969
+    second: Foso de agua egipcio animado_106
+  - first:
+      213: 3317434534570451205
+    second: Foso de agua egipcio animado_107
+  - first:
+      213: 9167333904537710454
+    second: Foso de agua egipcio animado_108
+  - first:
+      213: 4376112130139060426
+    second: Foso de agua egipcio animado_109
+  - first:
+      213: -4243391055520190342
+    second: Foso de agua egipcio animado_110
+  - first:
+      213: 8317011795463773035
+    second: Foso de agua egipcio animado_111
+  - first:
+      213: 8797388637854586885
+    second: Foso de agua egipcio animado_112
+  - first:
+      213: 9047033357922079805
+    second: Foso de agua egipcio animado_113
+  - first:
+      213: -5710601895631676501
+    second: Foso de agua egipcio animado_114
+  - first:
+      213: 3469264850251914846
+    second: Foso de agua egipcio animado_115
+  - first:
+      213: -8884670324060501392
+    second: Foso de agua egipcio animado_116
+  - first:
+      213: -5899747237130695393
+    second: Foso de agua egipcio animado_117
+  - first:
+      213: -8582600764264024393
+    second: Foso de agua egipcio animado_118
+  - first:
+      213: -7845101080240597048
+    second: Foso de agua egipcio animado_119
+  - first:
+      213: 3175248887948230359
+    second: Foso de agua egipcio animado_120
+  - first:
+      213: -4676739971752369922
+    second: Foso de agua egipcio animado_121
+  - first:
+      213: -6469076512536874762
+    second: Foso de agua egipcio animado_122
+  - first:
+      213: 8858700821427481163
+    second: Foso de agua egipcio animado_123
+  - first:
+      213: -7858481354609201983
+    second: Foso de agua egipcio animado_124
+  - first:
+      213: 4794437167045978904
+    second: Foso de agua egipcio animado_125
+  - first:
+      213: -8608706083648820004
+    second: Foso de agua egipcio animado_126
+  - first:
+      213: 4746420308697177148
+    second: Foso de agua egipcio animado_127
+  - first:
+      213: -1890983864319050575
+    second: Foso de agua egipcio animado_128
+  - first:
+      213: 2678832592503108680
+    second: Foso de agua egipcio animado_129
+  - first:
+      213: 598212487071477315
+    second: Foso de agua egipcio animado_130
+  - first:
+      213: 9191515454864142146
+    second: Foso de agua egipcio animado_131
+  - first:
+      213: 17967221771414746
+    second: Foso de agua egipcio animado_132
+  - first:
+      213: 6774536665758375756
+    second: Foso de agua egipcio animado_133
+  - first:
+      213: 9084953946983541535
+    second: Foso de agua egipcio animado_134
+  - first:
+      213: -8783522402948006665
+    second: Foso de agua egipcio animado_135
+  - first:
+      213: 3873817312210870760
+    second: Foso de agua egipcio animado_136
+  - first:
+      213: 5665531668308119988
+    second: Foso de agua egipcio animado_137
+  - first:
+      213: -8322247679773246113
+    second: Foso de agua egipcio animado_138
+  - first:
+      213: 4047782241756007520
+    second: Foso de agua egipcio animado_139
+  - first:
+      213: 5088901977103908220
+    second: Foso de agua egipcio animado_140
+  - first:
+      213: -7570359726241422515
+    second: Foso de agua egipcio animado_141
+  - first:
+      213: 8799091289978953138
+    second: Foso de agua egipcio animado_142
+  - first:
+      213: 4466914309800972863
+    second: Foso de agua egipcio animado_143
+  - first:
+      213: -3415034040158429598
+    second: Foso de agua egipcio animado_144
+  - first:
+      213: -1656655853257187733
+    second: Foso de agua egipcio animado_145
+  - first:
+      213: -8614005160581360702
+    second: Foso de agua egipcio animado_146
+  - first:
+      213: 5078098751762957398
+    second: Foso de agua egipcio animado_147
+  - first:
+      213: 2807189692999514670
+    second: Foso de agua egipcio animado_148
+  - first:
+      213: -93188704946836046
+    second: Foso de agua egipcio animado_149
+  - first:
+      213: 3270458929811955060
+    second: Foso de agua egipcio animado_150
+  - first:
+      213: -1652814527419240450
+    second: Foso de agua egipcio animado_151
+  - first:
+      213: -6183319966290076196
+    second: Foso de agua egipcio animado_152
+  - first:
+      213: 2670848157797025365
+    second: Foso de agua egipcio animado_153
+  - first:
+      213: 9197142737608443218
+    second: Foso de agua egipcio animado_154
+  - first:
+      213: 3911042186240186304
+    second: Foso de agua egipcio animado_155
+  - first:
+      213: -3782784309506395975
+    second: Foso de agua egipcio animado_156
+  - first:
+      213: 3355696793703817163
+    second: Foso de agua egipcio animado_157
+  - first:
+      213: 1055149661047181797
+    second: Foso de agua egipcio animado_158
+  - first:
+      213: 5874363284618659686
+    second: Foso de agua egipcio animado_159
+  - first:
+      213: 6560830988996611701
+    second: Foso de agua egipcio animado_160
+  - first:
+      213: -5639976455618211375
+    second: Foso de agua egipcio animado_161
+  - first:
+      213: -4967584811219630289
+    second: Foso de agua egipcio animado_162
+  - first:
+      213: -1479024515633905500
+    second: Foso de agua egipcio animado_163
+  - first:
+      213: 9093427079039954825
+    second: Foso de agua egipcio animado_164
+  - first:
+      213: 7461945739915683967
+    second: Foso de agua egipcio animado_165
+  - first:
+      213: 3400856392373315950
+    second: Foso de agua egipcio animado_166
+  - first:
+      213: -4295813456481891783
+    second: Foso de agua egipcio animado_167
+  - first:
+      213: 9156976278881333351
+    second: Foso de agua egipcio animado_168
+  - first:
+      213: -6127205470003788253
+    second: Foso de agua egipcio animado_169
+  - first:
+      213: 8208944776797369757
+    second: Foso de agua egipcio animado_170
+  - first:
+      213: -4703155165216662124
+    second: Foso de agua egipcio animado_171
+  - first:
+      213: -1388384213333716570
+    second: Foso de agua egipcio animado_172
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_0
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 1062
+        width: 145
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b73808885c0c2f80800000000000000
+      internalID: -8130109652931692616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_1
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 1066
+        width: 105
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 986dacbe45b6ecad0800000000000000
+      internalID: -2680086715761502583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_2
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 984
+        width: 160
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0140b8e697bed3b0800000000000000
+      internalID: -5485745437313842934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_3
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 1132
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e227c73a4aad8c10800000000000000
+      internalID: 2057487840518284005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_4
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 1092
+        width: 62
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6166c92bab7c24150800000000000000
+      internalID: 5855462070209504790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1034
+        width: 114
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01e300b633e80e2c0800000000000000
+      internalID: -4404364084078690800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_6
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1004
+        width: 92
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba4f65f2a2c071160800000000000000
+      internalID: 6996073921465742507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_7
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 1060
+        width: 174
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a4c70ec37b928bc0800000000000000
+      internalID: -3782289815357635423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_8
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 1092
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f086d35f8af02340800000000000000
+      internalID: 4837141493289746672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_9
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 1030
+        width: 83
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 954ed8c1667f41f40800000000000000
+      internalID: 5698451446468306009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_10
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 1110
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30a2f5073db6781e0800000000000000
+      internalID: -2195667737452271101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_11
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 1014
+        width: 37
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b685821de27be050800000000000000
+      internalID: 5830880505104795318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_12
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 970
+        width: 92
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0600c0464af29a930800000000000000
+      internalID: 4154904514325643360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_13
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 1066
+        width: 24
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaa3c462e1f14c170800000000000000
+      internalID: 8197711436073155242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_14
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 1094
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdc1445d10322bd20800000000000000
+      internalID: 3292732768341204188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_15
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 980
+        width: 53
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f63842eae635dd5e0800000000000000
+      internalID: -1883257334337862801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_16
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 1066
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2e4f866e0a69b300800000000000000
+      internalID: 268362262888009259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_17
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 1060
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d61500af8d220af40800000000000000
+      internalID: 5737624240572617069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_18
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 1060
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59fe1110443c01d30800000000000000
+      internalID: 4400231532784119701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_19
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 1060
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f5bc9bcf289a41d0800000000000000
+      internalID: -3365710440459094540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_20
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 1059
+        width: 39
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a391ed2b23dfa1990800000000000000
+      internalID: -7414335442321008326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_21
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 1046
+        width: 39
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a37181aa3d7ef51a0800000000000000
+      internalID: -6818476414537820358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_22
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 1048
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3599721ee104e30c0800000000000000
+      internalID: -4594164068500661933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_23
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 1050
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09a7cec1e0e6d4750800000000000000
+      internalID: 6290805261400308368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_24
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 1032
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40ad451f455be4db0800000000000000
+      internalID: -4805704375926990332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_25
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 1054
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac115616e3c17bc00800000000000000
+      internalID: 916232103440749002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_26
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 1024
+        width: 46
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 052a232375eb35a70800000000000000
+      internalID: 8814598177407803984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_27
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 1046
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 265c961bed1d9b2b0800000000000000
+      internalID: -5568188709877463710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_28
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 1004
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 604c1d14f1efbf7a0800000000000000
+      internalID: -6342196240019504122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_29
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 1004
+        width: 77
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa89dfb00ca641200800000000000000
+      internalID: 149862060677503151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_30
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 980
+        width: 47
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f2f07dd3a30736c0800000000000000
+      internalID: -4163855328151014669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_31
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 965
+        width: 52
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e3e74f2df1e2d890800000000000000
+      internalID: -7434631557299051549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 385
+        width: 634
+        height: 566
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c108c7eea98f11e0800000000000000
+      internalID: -2224908306591776315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_33
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 600
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63d224479b0d0da80800000000000000
+      internalID: -8444019806381658826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_34
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 629
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccb1761aee52838e0800000000000000
+      internalID: -1713577951374140468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_35
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 630
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b9243d6bbdb2da90800000000000000
+      internalID: -7290556234070742607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_36
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 616
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5730bd110cc8b7820800000000000000
+      internalID: 2917079940213703541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_37
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 616
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddbac2c952f7920d0800000000000000
+      internalID: -3447084240264713251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_38
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 576
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24a3d9e50ae941110800000000000000
+      internalID: 1230783009798306370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_39
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 600
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f379de34f68837820800000000000000
+      internalID: 2914823395301234495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_40
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 624
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f43efc9b6ffd21fa0800000000000000
+      internalID: -5831352316719013041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_41
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 596
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4259fb3a5f8ac43f0800000000000000
+      internalID: -915170851295357660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_42
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 559
+        width: 53
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88b01b72774bac420800000000000000
+      internalID: 2651129754520980360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_43
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 666
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e17dfbc464d257ac0800000000000000
+      internalID: -3858127725814360290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_44
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 634
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1628de3a7af21340800000000000000
+      internalID: 4833200753069270556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_45
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 634
+        width: 57
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1a2cff49784c9b80800000000000000
+      internalID: -8386748720200537569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_46
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 602
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 379f0ff10e58f9dc0800000000000000
+      internalID: -3630035576982275725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_47
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 614
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35578cd3534012da0800000000000000
+      internalID: -5971487004200241837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_48
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 584
+        width: 45
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a23b58f2c43812930800000000000000
+      internalID: 4116715897631388458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_49
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 634
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1488897f8e1a567c0800000000000000
+      internalID: -4078675865555662783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_50
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 496
+        width: 192
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b829f49baba28470800000000000000
+      internalID: 8395461408799140020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_51
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 636
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f0f2576941840d90800000000000000
+      internalID: -7132433757581938445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_52
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 648
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c3c9e5bdccc95720800000000000000
+      internalID: 2835522624298795974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_53
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 638
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81fc86feeef1342a0800000000000000
+      internalID: -6754519905046311144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_54
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 656
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8541ce020d435bd0800000000000000
+      internalID: -2642683885103528564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_55
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 636
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2988a00a4e5376460800000000000000
+      internalID: 7234810582447851666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_56
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 644
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18820eaab15036580800000000000000
+      internalID: -8835212427581708159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_57
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 638
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4faa4427d598aea50800000000000000
+      internalID: 6551199642405874420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_58
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 561
+        width: 43
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e3f045a2d426c560800000000000000
+      internalID: 7333589530353660905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_59
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 568
+        width: 86
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed573f20ff6839900800000000000000
+      internalID: 690043597742110174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_60
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 642
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b64b2c1b9e1536270800000000000000
+      internalID: 8242521807169696875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_61
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 582
+        width: 615
+        height: 377
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9337bde865ac1120800000000000000
+      internalID: 2385963772682908573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_62
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 533
+        width: 33
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fefb1c1a7d90135f0800000000000000
+      internalID: -778830438821937169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_63
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 574
+        width: 46
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 632ea2f92e60b06e0800000000000000
+      internalID: -1870393649839545802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_64
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 548
+        width: 36
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45852ea70382f8b20800000000000000
+      internalID: 3138771653985720404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_65
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 561
+        width: 64
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3427cec0c54339990800000000000000
+      internalID: -7380497794371653053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_66
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 604
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97cdcf37dc1fde5c0800000000000000
+      internalID: -4184422614040781703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_67
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 537
+        width: 31
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75ea952d8bed8c240800000000000000
+      internalID: 4812341087229816407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_68
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 660
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fb03abca461567e0800000000000000
+      internalID: -1772986367800570894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_69
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 503
+        width: 59
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a1fecf2ef46441d0800000000000000
+      internalID: -3367455578479726168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_70
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 594
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35c70e5795848f2a0800000000000000
+      internalID: -6703528496274047917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_71
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 578
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37cac8d945ff02620800000000000000
+      internalID: 2747476511581580403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_72
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 632
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85f92c79ecf069de0800000000000000
+      internalID: -1326855660230238376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_73
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 582
+        width: 34
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d5b196788c619a30800000000000000
+      internalID: 4220273659183478230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_74
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 626
+        width: 20
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25e9f0deaae429fa0800000000000000
+      internalID: -5795483274443776430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_75
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 569
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a624180d66cd60530800000000000000
+      internalID: 3820983668013351530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_76
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 412
+        width: 192
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e1f9397de57512e0800000000000000
+      internalID: -2155687183825374744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_77
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 617
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34709e294c479be70800000000000000
+      internalID: 9131458107097548611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_78
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 578
+        width: 53
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3deb0d472517cddb0800000000000000
+      internalID: -4765809706703733037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_79
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 648
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 295915f5c35ea19a0800000000000000
+      internalID: -6261440284445272686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_80
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 673
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b67c35f2c4a3b840800000000000000
+      internalID: 5238711948807009968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_81
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 644
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8517a21a1109e3760800000000000000
+      internalID: 7439542039855395160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_82
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 511
+        width: 120
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91e6f86102f38cdd0800000000000000
+      internalID: -2465651388935344615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_83
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 648
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46afb1f00994fe740800000000000000
+      internalID: 5183442579204340324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_84
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 539
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59610a818ad331120800000000000000
+      internalID: 2383316419986069141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_85
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 529
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b276e93254ff17970800000000000000
+      internalID: 8751056223372994347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_86
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 537
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0d90345f1d513cf0800000000000000
+      internalID: -274335713155048181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_87
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 511
+        width: 63
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72caaedfb51e92ce0800000000000000
+      internalID: -1429363621495133145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_88
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 481
+        width: 57
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d65805e12367d050800000000000000
+      internalID: 5825233640254625491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_89
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 505
+        width: 11
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 416396f420939e740800000000000000
+      internalID: 5181735528351479316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_90
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 519
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34137019bcd074260800000000000000
+      internalID: 7081644107026084163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_91
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 515
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43b3b725ad3119870800000000000000
+      internalID: 8687746984582003508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_92
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 535
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f67953ab4b49f0210800000000000000
+      internalID: 1301422321272461167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_93
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 529
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a3fbc823b131bd20800000000000000
+      internalID: 3292467448137905058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_94
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 495
+        width: 34
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b6b2889cdd0f7420800000000000000
+      internalID: 2629835948510328496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_95
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 548
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64a1c59782a1e3f30800000000000000
+      internalID: 4557108634082613830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_96
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 513
+        width: 59
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 852b14abcc1aed9c0800000000000000
+      internalID: -3900502326586002856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_97
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 499
+        width: 39
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e54e9467b917da960800000000000000
+      internalID: 7614867457471800414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_98
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 457
+        width: 29
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4480cbecfe9e905b0800000000000000
+      internalID: -5401529061879314364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_99
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 513
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b324d3f6361505280800000000000000
+      internalID: -9056649363132169669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_100
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 536
+        width: 16
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92e9dc42a4bc69a80800000000000000
+      internalID: -8460351330663424471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_101
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 548
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd5ea8e99dbcc4640800000000000000
+      internalID: 5065647816413210077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_102
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 501
+        width: 41
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13b26ce5aeb0005c0800000000000000
+      internalID: -4251384946997449935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_103
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 521
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03b91d2645c5407a0800000000000000
+      internalID: -6411898451963831504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_104
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 533
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e6739b87aab35150800000000000000
+      internalID: 5860232768903149288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_105
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 511
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 556cc8d72db1ba8a0800000000000000
+      internalID: -6292905463456676267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_106
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 473
+        width: 41
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92df40a2a12147c20800000000000000
+      internalID: 3203205138550684969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_107
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 562
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5016fa6f125e90e20800000000000000
+      internalID: 3317434534570451205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_108
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 513
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67f6d559d99e83f70800000000000000
+      internalID: 9167333904537710454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_109
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 564
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac87736fbc21bbc30800000000000000
+      internalID: 4376112130139060426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_110
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 562
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7036a441527c15c0800000000000000
+      internalID: -4243391055520190342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_111
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 564
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6b1a5d9926fb6370800000000000000
+      internalID: 8317011795463773035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_112
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 521
+        width: 13
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50851660b5a961a70800000000000000
+      internalID: 8797388637854586885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_113
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 511
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d341e02e7e48d8d70800000000000000
+      internalID: 9047033357922079805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_114
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 473
+        width: 36
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bab933df4dddfb0b0800000000000000
+      internalID: -5710601895631676501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_115
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 485
+        width: 38
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5e9307100e452030800000000000000
+      internalID: 3469264850251914846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_116
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 457
+        width: 109
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07a4bebc96f43b480800000000000000
+      internalID: -8884670324060501392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_117
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 475
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1d8b326523ef1ea0800000000000000
+      internalID: -5899747237130695393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_118
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 503
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b6fb05d31a74e880800000000000000
+      internalID: -8582600764264024393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_119
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 483
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c7d935f12a902390800000000000000
+      internalID: -7845101080240597048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_120
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 485
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7debb975a00c01c20800000000000000
+      internalID: 3175248887948230359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_121
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 457
+        width: 68
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef064dc26c1e81fb0800000000000000
+      internalID: -4676739971752369922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_122
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 487
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f0ba6dbf293936a0800000000000000
+      internalID: -6469076512536874762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_123
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 449
+        width: 78
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a65a0367d60fa70800000000000000
+      internalID: 8858700821427481163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_124
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 473
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ccec7018d011f290800000000000000
+      internalID: -7858481354609201983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_125
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 465
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81ba4bf8333498240800000000000000
+      internalID: 4794437167045978904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_126
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 453
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdc2e548d6bb78880800000000000000
+      internalID: -8608706083648820004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_127
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 463
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3c58968f1caed140800000000000000
+      internalID: 4746420308697177148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_128
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 469
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bc744bb130e1c5e0800000000000000
+      internalID: -1890983864319050575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_129
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 479
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 844f2e0cc002d2520800000000000000
+      internalID: 2678832592503108680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_130
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 465
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34e291866174d4800800000000000000
+      internalID: 598212487071477315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_131
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 467
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24fa0b28b92de8f70800000000000000
+      internalID: 9191515454864142146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_132
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 457
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adc294fc715df3000800000000000000
+      internalID: 17967221771414746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_133
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 465
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4f1368543df30e50800000000000000
+      internalID: 6774536665758375756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_134
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 465
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1bacba0b7d341e70800000000000000
+      internalID: 9084953946983541535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_135
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 452
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc399f59e8aa1680800000000000000
+      internalID: -8783522402948006665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_136
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 465
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e16613325092c530800000000000000
+      internalID: 3873817312210870760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_137
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 435
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b15b39f80300ae40800000000000000
+      internalID: 5665531668308119988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_138
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 441
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5dfb4214df618c80800000000000000
+      internalID: -8322247679773246113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_139
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 425
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06c4008b08c9c2830800000000000000
+      internalID: 4047782241756007520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_140
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 443
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7dbf02d2696f9640800000000000000
+      internalID: 5088901977103908220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_141
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 421
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d43e47f30fda0f690800000000000000
+      internalID: -7570359726241422515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_142
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 419
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bddd6d98e6ac1a70800000000000000
+      internalID: 8799091289978953138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_143
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 628
+        height: 371
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f32dbc5e5eaadfd30800000000000000
+      internalID: 4466914309800972863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_144
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 53
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26e5d7452ac5b90d0800000000000000
+      internalID: -3415034040158429598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_145
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 55
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6e988f57406209e0800000000000000
+      internalID: -1656655853257187733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_146
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 55
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c39a2602f7e47880800000000000000
+      internalID: -8614005160581360702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_147
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 31
+        width: 51
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6548f29e8e7097640800000000000000
+      internalID: 5078098751762957398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_148
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 69
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2abf54172425f620800000000000000
+      internalID: 2807189692999514670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_149
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 65
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bda098dd5de4bef0800000000000000
+      internalID: -93188704946836046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_150
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 31
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47d12fba111036d20800000000000000
+      internalID: 3270458929811955060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_151
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 65
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eff229db1f50019e0800000000000000
+      internalID: -1652814527419240450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_152
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 33
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdd13b4504f603aa0800000000000000
+      internalID: -6183319966290076196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_153
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 69
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5568f7eaf32c01520800000000000000
+      internalID: 2670848157797025365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_154
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 25
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25507bf5790d2af70800000000000000
+      internalID: 9197142737608443218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_155
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 25
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c7d9649520d64630800000000000000
+      internalID: 3911042186240186304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_156
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 30
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b033f966b9d08bc0800000000000000
+      internalID: -3782784309506395975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_157
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 71
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcf12a26474d19e20800000000000000
+      internalID: 3355696793703817163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_158
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 37
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e1579bb605a4ae00800000000000000
+      internalID: 1055149661047181797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_159
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 47
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 667ca4d984ee58150800000000000000
+      internalID: 5874363284618659686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_160
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 20
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57e84821601cc0b50800000000000000
+      internalID: 6560830988996611701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_161
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 16
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d15f45ab47cab1b0800000000000000
+      internalID: -5639976455618211375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_162
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 0
+        width: 603
+        height: 416
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f27c0affee79f0bb0800000000000000
+      internalID: -4967584811219630289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_163
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 119
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a00c8b0a03797be0800000000000000
+      internalID: -1479024515633905500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_164
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 55
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98f2815dfb7523e70800000000000000
+      internalID: 9093427079039954825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_165
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 63
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f78e9e88d182e8760800000000000000
+      internalID: 7461945739915683967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_166
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 39
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e69278fced4423f20800000000000000
+      internalID: 3400856392373315950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_167
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 33
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93acd09eb643264c0800000000000000
+      internalID: -4295813456481891783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_168
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 81
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 760766fe86d141f70800000000000000
+      internalID: 9156976278881333351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_169
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 74
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 326089e961bc7faa0800000000000000
+      internalID: -6127205470003788253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_170
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 33
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d953ec918c70ce170800000000000000
+      internalID: 8208944776797369757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_171
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 71
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49d97bdab490bbeb0800000000000000
+      internalID: -4703155165216662124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foso de agua egipcio animado_172
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 31
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a1db78f9e77bbce0800000000000000
+      internalID: -1388384213333716570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Foso de agua egipcio animado_0: -8130109652931692616
+      Foso de agua egipcio animado_1: -2680086715761502583
+      Foso de agua egipcio animado_10: -2195667737452271101
+      Foso de agua egipcio animado_100: -8460351330663424471
+      Foso de agua egipcio animado_101: 5065647816413210077
+      Foso de agua egipcio animado_102: -4251384946997449935
+      Foso de agua egipcio animado_103: -6411898451963831504
+      Foso de agua egipcio animado_104: 5860232768903149288
+      Foso de agua egipcio animado_105: -6292905463456676267
+      Foso de agua egipcio animado_106: 3203205138550684969
+      Foso de agua egipcio animado_107: 3317434534570451205
+      Foso de agua egipcio animado_108: 9167333904537710454
+      Foso de agua egipcio animado_109: 4376112130139060426
+      Foso de agua egipcio animado_11: 5830880505104795318
+      Foso de agua egipcio animado_110: -4243391055520190342
+      Foso de agua egipcio animado_111: 8317011795463773035
+      Foso de agua egipcio animado_112: 8797388637854586885
+      Foso de agua egipcio animado_113: 9047033357922079805
+      Foso de agua egipcio animado_114: -5710601895631676501
+      Foso de agua egipcio animado_115: 3469264850251914846
+      Foso de agua egipcio animado_116: -8884670324060501392
+      Foso de agua egipcio animado_117: -5899747237130695393
+      Foso de agua egipcio animado_118: -8582600764264024393
+      Foso de agua egipcio animado_119: -7845101080240597048
+      Foso de agua egipcio animado_12: 4154904514325643360
+      Foso de agua egipcio animado_120: 3175248887948230359
+      Foso de agua egipcio animado_121: -4676739971752369922
+      Foso de agua egipcio animado_122: -6469076512536874762
+      Foso de agua egipcio animado_123: 8858700821427481163
+      Foso de agua egipcio animado_124: -7858481354609201983
+      Foso de agua egipcio animado_125: 4794437167045978904
+      Foso de agua egipcio animado_126: -8608706083648820004
+      Foso de agua egipcio animado_127: 4746420308697177148
+      Foso de agua egipcio animado_128: -1890983864319050575
+      Foso de agua egipcio animado_129: 2678832592503108680
+      Foso de agua egipcio animado_13: 8197711436073155242
+      Foso de agua egipcio animado_130: 598212487071477315
+      Foso de agua egipcio animado_131: 9191515454864142146
+      Foso de agua egipcio animado_132: 17967221771414746
+      Foso de agua egipcio animado_133: 6774536665758375756
+      Foso de agua egipcio animado_134: 9084953946983541535
+      Foso de agua egipcio animado_135: -8783522402948006665
+      Foso de agua egipcio animado_136: 3873817312210870760
+      Foso de agua egipcio animado_137: 5665531668308119988
+      Foso de agua egipcio animado_138: -8322247679773246113
+      Foso de agua egipcio animado_139: 4047782241756007520
+      Foso de agua egipcio animado_14: 3292732768341204188
+      Foso de agua egipcio animado_140: 5088901977103908220
+      Foso de agua egipcio animado_141: -7570359726241422515
+      Foso de agua egipcio animado_142: 8799091289978953138
+      Foso de agua egipcio animado_143: 4466914309800972863
+      Foso de agua egipcio animado_144: -3415034040158429598
+      Foso de agua egipcio animado_145: -1656655853257187733
+      Foso de agua egipcio animado_146: -8614005160581360702
+      Foso de agua egipcio animado_147: 5078098751762957398
+      Foso de agua egipcio animado_148: 2807189692999514670
+      Foso de agua egipcio animado_149: -93188704946836046
+      Foso de agua egipcio animado_15: -1883257334337862801
+      Foso de agua egipcio animado_150: 3270458929811955060
+      Foso de agua egipcio animado_151: -1652814527419240450
+      Foso de agua egipcio animado_152: -6183319966290076196
+      Foso de agua egipcio animado_153: 2670848157797025365
+      Foso de agua egipcio animado_154: 9197142737608443218
+      Foso de agua egipcio animado_155: 3911042186240186304
+      Foso de agua egipcio animado_156: -3782784309506395975
+      Foso de agua egipcio animado_157: 3355696793703817163
+      Foso de agua egipcio animado_158: 1055149661047181797
+      Foso de agua egipcio animado_159: 5874363284618659686
+      Foso de agua egipcio animado_16: 268362262888009259
+      Foso de agua egipcio animado_160: 6560830988996611701
+      Foso de agua egipcio animado_161: -5639976455618211375
+      Foso de agua egipcio animado_162: -4967584811219630289
+      Foso de agua egipcio animado_163: -1479024515633905500
+      Foso de agua egipcio animado_164: 9093427079039954825
+      Foso de agua egipcio animado_165: 7461945739915683967
+      Foso de agua egipcio animado_166: 3400856392373315950
+      Foso de agua egipcio animado_167: -4295813456481891783
+      Foso de agua egipcio animado_168: 9156976278881333351
+      Foso de agua egipcio animado_169: -6127205470003788253
+      Foso de agua egipcio animado_17: 5737624240572617069
+      Foso de agua egipcio animado_170: 8208944776797369757
+      Foso de agua egipcio animado_171: -4703155165216662124
+      Foso de agua egipcio animado_172: -1388384213333716570
+      Foso de agua egipcio animado_18: 4400231532784119701
+      Foso de agua egipcio animado_19: -3365710440459094540
+      Foso de agua egipcio animado_2: -5485745437313842934
+      Foso de agua egipcio animado_20: -7414335442321008326
+      Foso de agua egipcio animado_21: -6818476414537820358
+      Foso de agua egipcio animado_22: -4594164068500661933
+      Foso de agua egipcio animado_23: 6290805261400308368
+      Foso de agua egipcio animado_24: -4805704375926990332
+      Foso de agua egipcio animado_25: 916232103440749002
+      Foso de agua egipcio animado_26: 8814598177407803984
+      Foso de agua egipcio animado_27: -5568188709877463710
+      Foso de agua egipcio animado_28: -6342196240019504122
+      Foso de agua egipcio animado_29: 149862060677503151
+      Foso de agua egipcio animado_3: 2057487840518284005
+      Foso de agua egipcio animado_30: -4163855328151014669
+      Foso de agua egipcio animado_31: -7434631557299051549
+      Foso de agua egipcio animado_32: -2224908306591776315
+      Foso de agua egipcio animado_33: -8444019806381658826
+      Foso de agua egipcio animado_34: -1713577951374140468
+      Foso de agua egipcio animado_35: -7290556234070742607
+      Foso de agua egipcio animado_36: 2917079940213703541
+      Foso de agua egipcio animado_37: -3447084240264713251
+      Foso de agua egipcio animado_38: 1230783009798306370
+      Foso de agua egipcio animado_39: 2914823395301234495
+      Foso de agua egipcio animado_4: 5855462070209504790
+      Foso de agua egipcio animado_40: -5831352316719013041
+      Foso de agua egipcio animado_41: -915170851295357660
+      Foso de agua egipcio animado_42: 2651129754520980360
+      Foso de agua egipcio animado_43: -3858127725814360290
+      Foso de agua egipcio animado_44: 4833200753069270556
+      Foso de agua egipcio animado_45: -8386748720200537569
+      Foso de agua egipcio animado_46: -3630035576982275725
+      Foso de agua egipcio animado_47: -5971487004200241837
+      Foso de agua egipcio animado_48: 4116715897631388458
+      Foso de agua egipcio animado_49: -4078675865555662783
+      Foso de agua egipcio animado_5: -4404364084078690800
+      Foso de agua egipcio animado_50: 8395461408799140020
+      Foso de agua egipcio animado_51: -7132433757581938445
+      Foso de agua egipcio animado_52: 2835522624298795974
+      Foso de agua egipcio animado_53: -6754519905046311144
+      Foso de agua egipcio animado_54: -2642683885103528564
+      Foso de agua egipcio animado_55: 7234810582447851666
+      Foso de agua egipcio animado_56: -8835212427581708159
+      Foso de agua egipcio animado_57: 6551199642405874420
+      Foso de agua egipcio animado_58: 7333589530353660905
+      Foso de agua egipcio animado_59: 690043597742110174
+      Foso de agua egipcio animado_6: 6996073921465742507
+      Foso de agua egipcio animado_60: 8242521807169696875
+      Foso de agua egipcio animado_61: 2385963772682908573
+      Foso de agua egipcio animado_62: -778830438821937169
+      Foso de agua egipcio animado_63: -1870393649839545802
+      Foso de agua egipcio animado_64: 3138771653985720404
+      Foso de agua egipcio animado_65: -7380497794371653053
+      Foso de agua egipcio animado_66: -4184422614040781703
+      Foso de agua egipcio animado_67: 4812341087229816407
+      Foso de agua egipcio animado_68: -1772986367800570894
+      Foso de agua egipcio animado_69: -3367455578479726168
+      Foso de agua egipcio animado_7: -3782289815357635423
+      Foso de agua egipcio animado_70: -6703528496274047917
+      Foso de agua egipcio animado_71: 2747476511581580403
+      Foso de agua egipcio animado_72: -1326855660230238376
+      Foso de agua egipcio animado_73: 4220273659183478230
+      Foso de agua egipcio animado_74: -5795483274443776430
+      Foso de agua egipcio animado_75: 3820983668013351530
+      Foso de agua egipcio animado_76: -2155687183825374744
+      Foso de agua egipcio animado_77: 9131458107097548611
+      Foso de agua egipcio animado_78: -4765809706703733037
+      Foso de agua egipcio animado_79: -6261440284445272686
+      Foso de agua egipcio animado_8: 4837141493289746672
+      Foso de agua egipcio animado_80: 5238711948807009968
+      Foso de agua egipcio animado_81: 7439542039855395160
+      Foso de agua egipcio animado_82: -2465651388935344615
+      Foso de agua egipcio animado_83: 5183442579204340324
+      Foso de agua egipcio animado_84: 2383316419986069141
+      Foso de agua egipcio animado_85: 8751056223372994347
+      Foso de agua egipcio animado_86: -274335713155048181
+      Foso de agua egipcio animado_87: -1429363621495133145
+      Foso de agua egipcio animado_88: 5825233640254625491
+      Foso de agua egipcio animado_89: 5181735528351479316
+      Foso de agua egipcio animado_9: 5698451446468306009
+      Foso de agua egipcio animado_90: 7081644107026084163
+      Foso de agua egipcio animado_91: 8687746984582003508
+      Foso de agua egipcio animado_92: 1301422321272461167
+      Foso de agua egipcio animado_93: 3292467448137905058
+      Foso de agua egipcio animado_94: 2629835948510328496
+      Foso de agua egipcio animado_95: 4557108634082613830
+      Foso de agua egipcio animado_96: -3900502326586002856
+      Foso de agua egipcio animado_97: 7614867457471800414
+      Foso de agua egipcio animado_98: -5401529061879314364
+      Foso de agua egipcio animado_99: -9056649363132169669
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
